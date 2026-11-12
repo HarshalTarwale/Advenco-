@@ -7,7 +7,7 @@
  *  - Column 2: Quick Links (About Us, Privacy Policy, Terms & Conditions, Blogs)
  *  - Column 3: Blinds by Room (Bathroom, Bedroom, Kitchen, Dining Room,
  *    Living Room, Office)
- *  - Column 4: Contact Info (email, address, phone) + "Shop Online" button
+ *  - Column 4: Contact Info (email, address, phone) + "View Our Blinds" button
  *
  * Bottom bar: copyright + "Back to Top" link.
  */
@@ -65,8 +65,7 @@ export default function Footer() {
 
             {/* Company description */}
             <p className="text-white/50 text-sm leading-relaxed">
-              Advenco Window Blinds and Shutters, your premier destination for
-              high-quality window coverings in the UK.
+              Blinds and shutters for homes and workspaces. Contact Advenco for advice on styles, materials and fitting.
             </p>
 
             {/* Social links */}
@@ -186,16 +185,14 @@ export default function Footer() {
                 0800 054 1880
               </a>
 
-              {/* Shop Online CTA */}
-              <a
+              {/* View Our Blinds CTA */}
+              <Link
                 id="footer-shop-online-btn"
-                href="https://www.onlineblindsexpress.co.uk/"
-                target="_blank"
-                rel="noopener noreferrer"
+                href="/#made-to-measure"
                 className="inline-block mt-2 px-5 py-2.5 border border-white/20 hover:border-[#00aeef] hover:bg-[#00aeef]/10 text-white/55 hover:text-white text-xs font-semibold tracking-widest uppercase rounded-sm transition-all"
               >
-                Shop Online
-              </a>
+                View Our Blinds
+              </Link>
             </div>
           </div>
         </div>
@@ -210,7 +207,7 @@ export default function Footer() {
             Copyright &copy; {currentYear} Advenco Blind Sand Shutters | All rights reserved
           </p>
           <a
-            href="#hero"
+            href="#top"
             className="flex items-center gap-1.5 text-white/30 hover:text-white/60 text-xs transition-colors"
             aria-label="Back to top of page"
           >

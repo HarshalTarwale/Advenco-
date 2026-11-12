@@ -1,70 +1,36 @@
 import type { TownPageContent } from "./types";
 
-
 const content: TownPageContent = {
-  slug: "advenco-window-blinds-and-shutters-bolton",
-  town: "Bolton",
-  sourceUrl: "https://advencoblindsandshutters.co.uk/areas/advenco-window-blinds-and-shutters-bolton/",
-  metaTitle: "Advenco Window Blinds and Shutters – Bolton",
-  metaDescription:
-    "Venetian, Roman, roller, and pleated blinds for Bolton homes and offices, with expert consultation, made-to-measure fitting, and after-sales support.",
-
-  badgeLabel: "Bolton",
-  heroHeading: "Advenco Blinds",
-  heroSubheading: "in Bolton",
-  heroBody:
-    "Advenco Window Blinds and Shutters in Bolton are your gateway to transforming your space with light, privacy, and pure style. Their showroom isn't just a shop, it's a canvas for your interior artistry.",
-  heroImage: "/images/stock/photo-1745761264415-6acbdb47a0c7.jpg",
-  heroImageAlt: "Close-up of wooden Venetian shutter slats on a balcony window",
-
-  introHeading: "A Symphony of Light and Style: Unveiling the Enchantment of Advenco Window Blinds and Shutters in Bolton",
-  introParagraphs: [
-    "Advenco Window Blinds and Shutters in Bolton are your gateway to transforming your space with light, privacy, and pure style. Nestled in the heart of this vibrant city, their showroom isn't just a shop, it's a canvas for your interior artistry. Imagine stepping into a sun-dappled haven of possibilities, where fabrics whisper stories and innovative designs steal the spotlight.",
+  "slug": "advenco-window-blinds-and-shutters-bolton",
+  "town": "Bolton",
+  "sourceUrl": "https://advencoblindsandshutters.co.uk/areas/advenco-window-blinds-and-shutters-bolton/",
+  "metaTitle": "Blinds and Shutters in Bolton | Advenco",
+  "metaDescription": "Explore blinds and shutters for your home in Bolton. Contact Advenco for advice, a quote and measuring and fitting availability.",
+  "badgeLabel": "Areas we cover",
+  "heroHeading": "Blinds and Shutters",
+  "heroSubheading": "in Bolton",
+  "heroBody": "Looking for blinds or shutters in Bolton? Tell us about your windows and the rooms you are updating. We can help you compare styles and check measuring and fitting availability for your postcode.",
+  "heroImage": "/images/products/perfectfitshutter3.webp",
+  "heroImageAlt": "White framed shutters at a kitchen window and glazed doors",
+  "introHeading": "Choosing window coverings in Bolton",
+  "introParagraphs": [
+    "Start with the room: how much daylight you want, when you need privacy and how you use the windows. Then compare the fabrics, finishes and fitting systems that suit those needs."
   ],
-
-  sections: [
+  "sections": [
     {
-      heading: "Weaving Comfort and Control, Thread by Thread",
-      body: "Visualize sunlight dancing through a vibrant tapestry of blinds by Advenco Blinds in Bolton, casting playful patterns on your Bolton walls. This isn't mere decoration; it's Advenco Blinds and Shutter's artistry weaving comfort and control into every thread of your home. Their symphony of options goes beyond the ordinary. Blackout roller blinds by Advenco Window Blinds and Shutters in Bolton cloak your movie nights in luxurious darkness, while translucent Roman shades by Advenco Blinds in Bolton paint your child's room in the gentle glow of dawn. Each window becomes a canvas, where you sculpt the perfect balance of light and privacy. Wake up to the sun's soft caress through sheer fabrics, or enjoy a book bathed in the golden warmth of wood-toned Venetian blinds by Advenco Window Blinds and Shutters in Bolton. At Advenco Window Blinds and Shutters in Bolton, comfort isn't an afterthought, it's woven into the very fabric of your sanctuary.",
-      image: "/images/stock/photo-1696123460860-db4ba71573b8.jpg",
-      imageAlt: "Living room styled with blinds",
-      imageLeft: false,
+      "heading": "Compare the styles",
+      "body": "Roller blinds offer a simple fabric finish, Roman blinds fold into soft pleats, and Venetian or vertical blinds let you adjust the angle of light. Plantation shutters are another option for adjustable light and privacy."
     },
     {
-      heading: "Beyond Beauty: Bolton Office Windows Are More Than Just Openings",
-      body: "Your Bolton office windows are more than just openings; they're portals to success. Advenco Blinds and Shutter's commercial blind solutions help you create a professional and productive environment that reflects your brand identity. Imagine well-lit conference rooms bathed in the soft glow of adjustable venetian blinds by Advenco Window Blinds and Shutters in Bolton, allowing for optimal control over light and privacy. Picture open-plan offices empowered by motorized blinds that dance to your touch, adjusting to the changing needs of your workspace in Bolton. They offer durable blinds that excel at glare control, heat regulation, and noise reduction, ensuring employee comfort and focus throughout the day. Choose from a variety of materials and styles to complement your brand aesthetic, from sleek aluminum blinds by Advenco Window Blinds and Shutters in Bolton for a modern touch to classic wooden blinds exuding warmth and sophistication.",
-      image: "/images/stock/photo-1735822083502-0c5fab870457.jpg",
-      imageAlt: "Modern office fitted with blinds",
-      imageLeft: true,
+      "heading": "Check your windows",
+      "body": "Bay windows, glazed doors and roof windows need different fitting arrangements. Perfect Fit systems are suitable only for compatible frames. Share photographs and any window model details with your enquiry."
     },
     {
-      heading: "Venetian Blinds: Timeless Icons of Elegance",
-      body: "Undisputed champions of window dressing, Venetian blinds by Advenco Blinds in Bolton offer timeless elegance and effortless light control. Advenco Window Blinds and Shutters in Bolton crafts them in a variety of materials, from the rich warmth of wood to the sleek sophistication of aluminum. Imagine sunlight filtering through the slats, painting geometric patterns on your walls, or tilt them closed for instant privacy. Venetian blinds by Advenco Blinds in Bolton are the perfect blend of form and function, a testament to Advenco Blinds and Shutter's dedication to quality.",
-    },
-    {
-      heading: "Roman Blinds: A Touch of Theatrical Drama",
-      body: "If you crave a touch of drama, roman blinds by Advenco Blinds in Bolton are your theatrical muse. These beauties unfurl like luxurious tapestries, adding instant grandeur to any space. Advenco Blinds and Shutter's collection boasts a treasure trove of fabrics, from sumptuous velvets in jewel tones to crisp linens in calming neutrals. Imagine the soft folds cascading down your window, framing the view like a work of art. Roman blinds by Advenco Blinds in Bolton are the epitome of elegance, perfect for injecting a touch of Hollywood glamour into your home.",
-    },
-    {
-      heading: "Roller Blinds: Simplicity Redefined",
-      body: "For those who appreciate streamlined aesthetics, roller blinds by Advenco Blinds in Bolton offer minimalist perfection. These sleek wonders roll effortlessly up and down, revealing stunning vistas or cloaking your space in comforting darkness. Advenco Blinds and Shutter's roller blinds in Bolton come in a vast array of colors, patterns, and even blackout fabrics, making them ideal for any room. Imagine the clean lines and uncluttered beauty we bring to your windows, a testament to the power of simplicity.",
-    },
-    {
-      heading: "Pleated Blinds: A Symphony of Light and Texture",
-      body: "Pleated blinds by Advenco Window Blinds and Shutters in Bolton are like delicate concertos of light and texture. Their accordion-like folds dance in the breeze, diffusing sunlight into a soft, ethereal glow. Advenco Window Blinds and Shutters in Bolton offers them in a variety of fabrics, from translucent sheers to opaque materials, letting you customize the interplay of light and privacy. Imagine the gentle play of shadows on your walls, creating a serene ambiance that whispers of tranquility.",
-    },
-    {
-      heading: "Expert Consultations & Made-to-Measure Blinds",
-      body: "The knowledgeable team of Advenco Window Blinds and Shutters in Bolton guides you through the blind selection process, considering your style preferences, functional needs, and budget. No window is too big or too small for Advenco Window Blinds and Shutters in Bolton. They offer custom-made blinds to ensure a perfect fit for any space.",
-    },
-    {
-      heading: "Professional Installation & After-Sales Support",
-      body: "The skilled technicians of Advenco Window Blinds and Shutters in Bolton handle the installation process with care and precision, ensuring your blinds are mounted flawlessly. Advenco Window Blinds and Shutters in Bolton stands behind their products and offers ongoing support to ensure your blinds continue to function flawlessly for years to come.",
-    },
+      "heading": "Measuring, quotes and fitting",
+      "body": "Contact our team with your Bolton postcode, the number of windows and your preferred style. We will explain the available appointments, the price and the fitting arrangements before you order."
+    }
   ],
-
-  closingBody:
-    "Visiting Advenco Window Blinds and Shutters in Bolton is an experience in itself. It's a chance to explore the endless possibilities of window treatments, to be inspired by their stunning displays, and to receive the guidance of passionate experts. So, whether you're building a new home, refreshing your existing space, or simply seeking a touch of magic for your windows, step into Advenco Blinds and Shutter's world and let them paint your interior masterpiece, one exquisite blind stroke at a time.",
+  "closingBody": "Use the form below to request advice or a quote. You can also call 0800 054 1880 or email info@advencoblindsandshutters.co.uk."
 };
 
 export default content;

@@ -2,8 +2,8 @@
  * Navbar Component — Advenco Blinds & Shutters
  *
  * A two-tier navigation:
- *  - Top utility bar: email, phone, and "FREE CONSULTATION & INSTALLATION" tagline
- *  - Main nav bar: logo, nav links (with dropdowns), and "Get A Quote" CTA button
+ *  - Top utility bar: email, phone, and service tagline
+ *  - Main nav bar: logo, nav links (with dropdowns), and "Request a Quote" CTA button
  *  - BLINDS gets a two-column mega-menu: category list on the left, that
  *    category's sub-products on the right (grid of icon + label cards)
  *
@@ -19,8 +19,6 @@
 import { useState, useEffect, useRef } from "react";
 import Link from "next/link";
 import Image from "next/image";
-import SeasonalBanner from "@/components/SeasonalBanner";
-import { seasonalCopy } from "@/data/seasonal";
 
 /* ---------- Type Definitions ---------- */
 
@@ -50,6 +48,8 @@ const blindCategories: BlindCategory[] = [
     label: "Products",
     href: "/roller-blinds/",
     products: [
+      { label: "Day and Night Blinds", href: "/day-and-night-blinds/" },
+      { label: "Aluminium Venetian Blinds", href: "/aluminium-venetian-blinds/" },
       { label: "Roller Blinds",                  href: "/roller-blinds/" },
       { label: "Roman Blinds",                   href: "/roman-blinds/" },
       { label: "Vertical Blinds",                 href: "/vertical-blinds/" },
@@ -90,7 +90,7 @@ const blindCategories: BlindCategory[] = [
     label: "Vertical Blinds",
     href: "/vertical-blinds/",
     products: [
-      { label: "Waterproof Vertical Blinds",   href: "/waterproof-vertical-blinds/" },
+      { label: "Moisture-Resistant Vertical Blinds",   href: "/waterproof-vertical-blinds/" },
       { label: "Dimout Vertical Blinds",       href: "/dimout-vertical-blinds/" },
       { label: "Conservatory Vertical Blinds", href: "/conservatory-vertical-blinds/" },
       { label: "Bifold Door Vertical Blinds",  href: "/bifold-door-vertical-blinds/" },
@@ -105,7 +105,7 @@ const blindCategories: BlindCategory[] = [
       { label: "Skylight Window Blinds", href: "/skylight-window-blinds/" },
       { label: "Fakro Window Blinds",    href: "/fakro-window-blinds/" },
       { label: "Dakstra Window Blinds",  href: "/dakstra-window-blinds/" },
-      { label: "Roofline Window Blinds", href: "/roofline-window-blinds/" },
+      { label: "Roof Window and Skylight Blinds", href: "/roofline-window-blinds/" },
       { label: "Velux Window Blinds",    href: "/velux-blinds/" },
     ],
   },
@@ -122,7 +122,7 @@ const blindCategories: BlindCategory[] = [
     ],
   },
   {
-    label: "Motorized Blinds",
+    label: "Motorised Blinds",
     href: "/day-and-night-motorised-blinds/",
     products: [
       { label: "Day and Night Motorised Blinds", href: "/day-and-night-motorised-blinds/" },
@@ -150,7 +150,7 @@ const navItems: NavItem[] = [
       { label: "All Areas",           href: "/areas/" },
     ],
   },
-  { label: "BLINDS SCREEN", href: "/blinds-screens/" },
+  { label: "SCREEN BLINDS", href: "/blinds-screens/" },
   { label: "BLOGS",         href: "/blog/" },
   { label: "CONTACT US",    href: "/contact-us/" },
 ];
@@ -318,7 +318,7 @@ function BlackoutVerticalIcon() {
 
 /* Product labels that map to a vertical-blind-specific icon (used in "Vertical Blinds") */
 const verticalBlindIcons: Record<string, () => React.JSX.Element> = {
-  "Waterproof Vertical Blinds": WaterproofVerticalIcon,
+  "Moisture-Resistant Vertical Blinds": WaterproofVerticalIcon,
   "Dimout Vertical Blinds": DimoutVerticalIcon,
   "Conservatory Vertical Blinds": ConservatoryVerticalIcon,
   "Bifold Door Vertical Blinds": BifoldDoorVerticalIcon,
@@ -392,7 +392,7 @@ const veluxBlindIcons: Record<string, () => React.JSX.Element> = {
   "Skylight Window Blinds": SkylightWindowIcon,
   "Fakro Window Blinds": FakroWindowIcon,
   "Dakstra Window Blinds": DakstraWindowIcon,
-  "Roofline Window Blinds": RooflineWindowIcon,
+  "Roof Window and Skylight Blinds": RooflineWindowIcon,
   "Velux Window Blinds": VeluxWindowIcon,
 };
 
@@ -476,7 +476,7 @@ const perfectFitIcons: Record<string, () => React.JSX.Element> = {
   "Wooden Venetian Perfect Fit Blinds": WoodenVenetianPerfectFitIcon,
 };
 
-/* Motorized-blind glyphs — blind + remote/wifi motif, used for the "Motorized Blinds" mega-menu column */
+/* Motorized-blind glyphs — blind + remote/wifi motif, used for the "Motorised Blinds" mega-menu column */
 function DayNightMotorisedIcon() {
   return (
     <svg className="w-8 h-8" viewBox="0 0 48 48" fill="none" stroke="currentColor" strokeWidth={1.5} strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
@@ -522,7 +522,7 @@ function RollerMotorisedIcon() {
   );
 }
 
-/* Product labels that map to a Motorized-blind-specific icon (used in "Motorized Blinds") */
+/* Product labels that map to a Motorized-blind-specific icon (used in "Motorised Blinds") */
 const motorizedBlindIcons: Record<string, () => React.JSX.Element> = {
   "Day and Night Motorised Blinds": DayNightMotorisedIcon,
   "Roman Motorised Blinds": RomanMotorisedIcon,
@@ -653,6 +653,7 @@ export default function Navbar() {
   const [isScrolled, setIsScrolled] = useState(false);
   // Mobile menu open/close
   const [mobileOpen, setMobileOpen] = useState(false);
+  const [mobileTop, setMobileTop] = useState(64);
   // Track which dropdown is open (by label)
   const [openDropdown, setOpenDropdown] = useState<string | null>(null);
   // BLINDS mega-menu open state + which category is active in the left column
@@ -661,6 +662,60 @@ export default function Navbar() {
   // Mobile "BLINDS" accordion — which category is expanded
   const [mobileActiveCategory, setMobileActiveCategory] = useState<string | null>(null);
   const navRef = useRef<HTMLElement>(null);
+  const mobilePanelRef = useRef<HTMLDivElement>(null);
+
+  const toggleMobileMenu = () => {
+    setMobileTop(navRef.current?.getBoundingClientRect().bottom ?? 64);
+    setMobileOpen((previous) => !previous);
+  };
+
+  useEffect(() => {
+    if (!mobileOpen) return;
+    const panel = mobilePanelRef.current;
+    const toggle = document.getElementById("mobile-menu-toggle");
+    const frame = requestAnimationFrame(() => panel?.querySelector<HTMLElement>("a, button")?.focus());
+    const onKeyDown = (event: KeyboardEvent) => {
+      if (event.key === "Escape") {
+        event.preventDefault();
+        setMobileOpen(false);
+        return;
+      }
+      if (event.key !== "Tab" || !panel) return;
+      const controls = [...panel.querySelectorAll<HTMLElement>('a[href], button:not([disabled])')].filter(element => element.getClientRects().length > 0);
+      const first = controls[0], last = controls[controls.length - 1];
+      if (event.shiftKey && document.activeElement === first) {
+        event.preventDefault();
+        last?.focus();
+      } else if (!event.shiftKey && document.activeElement === last) {
+        event.preventDefault();
+        first?.focus();
+      }
+    };
+    const onResize = () => {
+      if (window.innerWidth >= 1024) setMobileOpen(false);
+      else setMobileTop(navRef.current?.getBoundingClientRect().bottom ?? 64);
+    };
+    document.addEventListener("keydown", onKeyDown);
+    window.addEventListener("resize", onResize);
+    return () => {
+      cancelAnimationFrame(frame);
+      document.removeEventListener("keydown", onKeyDown);
+      window.removeEventListener("resize", onResize);
+      toggle?.focus({ preventScroll: true });
+    };
+  }, [mobileOpen]);
+
+  useEffect(() => {
+    const onEscape = (event: KeyboardEvent) => {
+      if (event.key !== "Escape" || mobileOpen) return;
+      const trigger = navRef.current?.querySelector<HTMLElement>('button[aria-expanded="true"]');
+      setOpenDropdown(null);
+      setBlindsMenuOpen(false);
+      trigger?.focus();
+    };
+    document.addEventListener("keydown", onEscape);
+    return () => document.removeEventListener("keydown", onEscape);
+  }, [mobileOpen]);
 
   /* ---- Scroll listener ---- */
   useEffect(() => {
@@ -730,7 +785,7 @@ export default function Navbar() {
 
           {/* Right: tagline */}
           <span className="hidden sm:block font-medium tracking-wider text-xs text-white/70 uppercase">
-            {seasonalCopy?.topBarTagline ?? "Free Consultation & Installation"}
+            Advice, Measuring & Fitting
           </span>
         </div>
       </div>
@@ -762,12 +817,12 @@ export default function Navbar() {
             </Link>
 
             {/* ---- Desktop Navigation Links ---- */}
-            <ul className="hidden lg:flex items-center gap-1 xl:gap-2" role="menubar">
+            <ul className="hidden lg:flex items-center gap-1 xl:gap-2">
               {/* HOME — always first */}
-              <li role="none">
+              <li>
                 <Link
                   href={homeItem.href}
-                  role="menuitem"
+
                   className="block px-3 py-2 font-heading text-[12px] xl:text-[13px] font-semibold text-advenco-graphite-mid hover:text-advenco-teal transition-colors uppercase"
                 >
                   {homeItem.label}
@@ -775,10 +830,9 @@ export default function Navbar() {
               </li>
 
               {/* BLINDS — mega-menu trigger, right after Home */}
-              <li className="relative" role="none">
+              <li className="relative">
                 <button
-                  role="menuitem"
-                  aria-haspopup="true"
+
                   aria-expanded={blindsMenuOpen}
                   onClick={() => setBlindsMenuOpen((prev) => !prev)}
                   className="flex items-center gap-1 px-3 py-2 font-heading text-[12px] xl:text-[13px] font-semibold text-advenco-graphite-mid hover:text-advenco-teal transition-colors uppercase"
@@ -799,7 +853,7 @@ export default function Navbar() {
                 {/* ---- BLINDS Mega-Menu Panel ---- */}
                 {blindsMenuOpen && (
                   <div
-                    role="menu"
+
                     aria-label="Blinds submenu"
                     className="absolute top-full left-0 mt-1 w-[min(90vw,860px)] bg-white shadow-xl rounded-lg border border-advenco-border z-50 animate-fade-in overflow-hidden"
                   >
@@ -809,7 +863,7 @@ export default function Navbar() {
                         {blindCategories.map((cat) => (
                           <li key={cat.label}>
                             <button
-                              role="menuitem"
+
                               onMouseEnter={() => setActiveCategory(cat.label)}
                               onFocus={() => setActiveCategory(cat.label)}
                               onClick={() => setActiveCategory(cat.label)}
@@ -834,7 +888,7 @@ export default function Navbar() {
                               <Link
                                 key={product.label}
                                 href={product.href}
-                                role="menuitem"
+
                                 onClick={() => setBlindsMenuOpen(false)}
                                 className="flex flex-col items-center text-center gap-2 group"
                               >
@@ -854,14 +908,13 @@ export default function Navbar() {
               </li>
 
               {navItems.map((item) => (
-                <li key={item.label} className="relative group" role="none">
+                <li key={item.label} className="relative group">
                   {item.dropdown ? (
                     /* Items with dropdown */
                     <>
                       <button
-                        role="menuitem"
-                        aria-haspopup="true"
-                        aria-expanded={openDropdown === item.label}
+
+                              aria-expanded={openDropdown === item.label}
                         onClick={() => toggleDropdown(item.label)}
                         className="flex items-center gap-1 px-3 py-2 font-heading text-[12px] xl:text-[13px] font-semibold text-advenco-graphite-mid hover:text-advenco-teal transition-colors uppercase"
                       >
@@ -884,15 +937,15 @@ export default function Navbar() {
                       {/* Dropdown Panel */}
                       {openDropdown === item.label && (
                         <ul
-                          role="menu"
+
                           aria-label={`${item.label} submenu`}
                           className="absolute top-full left-0 mt-1 w-56 bg-white shadow-xl rounded-lg border border-gray-100 py-2 z-50 animate-fade-in"
                         >
                           {item.dropdown.map((sub) => (
-                            <li key={sub.label} role="none">
+                            <li key={sub.label}>
                               <Link
                                 href={sub.href}
-                                role="menuitem"
+
                                 onClick={() => setOpenDropdown(null)}
                                 className="block px-4 py-2.5 text-[13px] text-advenco-graphite-mid hover:bg-[#f0f9ff] hover:text-advenco-teal transition-colors"
                               >
@@ -907,7 +960,7 @@ export default function Navbar() {
                     /* Regular nav links */
                     <Link
                       href={item.href}
-                      role="menuitem"
+
                       className="block px-3 py-2 font-heading text-[12px] xl:text-[13px] font-semibold text-advenco-graphite-mid hover:text-advenco-teal transition-colors uppercase"
                     >
                       {item.label}
@@ -922,16 +975,16 @@ export default function Navbar() {
               {/* Desktop CTA */}
               <Link
                 id="get-a-quote-nav"
-                href="#contact"
+                href="/contact-us/#contact"
                 className="hidden lg:inline-flex items-center px-5 py-2.5 bg-advenco-teal hover:bg-advenco-teal-dark text-white text-xs font-bold tracking-widest uppercase transition-colors rounded-sm"
               >
-                Get A Quote
+                Request a Quote
               </Link>
 
               {/* Mobile hamburger button */}
               <button
                 id="mobile-menu-toggle"
-                onClick={() => setMobileOpen((prev) => !prev)}
+                onClick={toggleMobileMenu}
                 aria-label={mobileOpen ? "Close menu" : "Open menu"}
                 aria-expanded={mobileOpen}
                 aria-controls="mobile-menu"
@@ -962,10 +1015,14 @@ export default function Navbar() {
         ============================================================ */}
         <div
           id="mobile-menu"
+          ref={mobilePanelRef}
           role="dialog"
           aria-modal="true"
+          aria-hidden={!mobileOpen}
+          inert={!mobileOpen}
           aria-label="Mobile navigation"
-          className={`lg:hidden fixed inset-0 top-26 z-40 bg-white overflow-y-auto transition-transform duration-300 ${
+          style={{ top: mobileTop }}
+          className={`lg:hidden fixed inset-x-0 bottom-0 z-40 bg-white overflow-y-auto overscroll-contain transition-transform duration-300 ${
             mobileOpen ? "translate-x-0" : "translate-x-full"
           }`}
         >
@@ -985,6 +1042,7 @@ export default function Navbar() {
             <div className="border-b border-gray-100">
               <button
                 onClick={() => toggleDropdown("BLINDS")}
+                aria-expanded={openDropdown === "BLINDS"}
                 className="flex items-center justify-between w-full py-3 text-sm font-semibold tracking-widest text-advenco-graphite-mid uppercase"
               >
                 Blinds
@@ -1007,6 +1065,7 @@ export default function Navbar() {
                         onClick={() =>
                           setMobileActiveCategory((prev) => (prev === cat.label ? null : cat.label))
                         }
+                        aria-expanded={mobileActiveCategory === cat.label}
                         className="flex items-center justify-between w-full py-2 text-[13px] font-semibold text-advenco-graphite-mid uppercase"
                       >
                         {cat.label}
@@ -1030,7 +1089,7 @@ export default function Navbar() {
                               <Link
                                 href={product.href}
                                 onClick={() => setMobileOpen(false)}
-                                className="block py-1 text-sm text-advenco-muted hover:text-advenco-teal transition-colors"
+                                className="flex min-h-11 items-center py-2 text-sm text-advenco-muted hover:text-advenco-teal transition-colors"
                               >
                                 {product.label}
                               </Link>
@@ -1050,6 +1109,7 @@ export default function Navbar() {
                   <>
                     <button
                       onClick={() => toggleDropdown(item.label)}
+                      aria-expanded={openDropdown === item.label}
                       className="flex items-center justify-between w-full py-3 text-sm font-semibold tracking-widest text-advenco-graphite-mid uppercase"
                     >
                       {item.label}
@@ -1073,7 +1133,7 @@ export default function Navbar() {
                             <Link
                               href={sub.href}
                               onClick={() => setMobileOpen(false)}
-                              className="block py-1.5 text-sm text-advenco-muted hover:text-advenco-teal transition-colors"
+                              className="flex min-h-11 items-center py-2 text-sm text-advenco-muted hover:text-advenco-teal transition-colors"
                             >
                               {sub.label}
                             </Link>
@@ -1097,11 +1157,11 @@ export default function Navbar() {
             {/* Mobile CTA */}
             <div className="pt-4">
               <Link
-                href="#contact"
+                href="/contact-us/#contact"
                 onClick={() => setMobileOpen(false)}
                 className="flex items-center justify-center w-full py-3 bg-advenco-teal hover:bg-advenco-teal-dark text-white text-sm font-bold tracking-widest uppercase rounded-sm transition-colors"
               >
-                Get A Quote
+                Request a Quote
               </Link>
             </div>
           </div>
@@ -1109,7 +1169,6 @@ export default function Navbar() {
       </nav>
 
       {/* Seasonal promo strip — renders nothing outside a campaign */}
-      <SeasonalBanner />
     </>
   );
 }

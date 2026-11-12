@@ -40,22 +40,23 @@ const spaceGrotesk = localFont({
    SEO Metadata
 ───────────────────────────────────────────────── */
 export const metadata: Metadata = {
+  metadataBase: new URL("https://www.advencoblindsandshutters.co.uk"),
   title: "Advenco Blinds and Shutters | High-Quality Window Blinds & Shutters",
   description:
-    "Explore a wide selection of high-quality window blinds and shutters at Advenco. Discover motorized, roller, Venetian, and custom-made solutions for your home or business.",
+    "Explore a wide selection of high-quality window blinds and shutters at Advenco. Discover motorised, roller, Venetian, and custom-made solutions for your home or business.",
   keywords:
     "window blinds UK, plantation shutters, roller blinds, venetian blinds, motorised blinds, made to measure blinds",
   openGraph: {
     title: "Advenco Blinds and Shutters | High-Quality Window Blinds & Shutters",
     description:
-      "Premium window blinds and shutters in the UK. Bespoke plantation shutters, roller blinds, and motorised solutions. Free consultation and installation.",
+      "Explore roller, Roman, wooden and vertical blinds, plantation shutters and compatible in-frame systems. Contact Advenco for advice and a quote.",
     url: "https://advencoblindsandshutters.co.uk",
     siteName: "Advenco Blinds and Shutters",
     locale: "en_GB",
     type: "website",
     images: [
       {
-        url: "/images/stock/photo-1745761264415-6acbdb47a0c7.jpg",
+        url: "/images/hero/advenco-hero-shutters.webp",
         width: 1200,
         height: 800,
       },
@@ -85,7 +86,7 @@ export default function RootLayout({
       lang="en-GB"
       className={`${outfit.variable} ${spaceGrotesk.variable}`}
     >
-      <body className="min-h-full flex flex-col bg-white">
+      <body id="top" className="min-h-full flex flex-col bg-white">
         {children}
         <WhatsAppButton />
       </body>

@@ -1,75 +1,36 @@
 import type { TownPageContent } from "./types";
 
-
 const content: TownPageContent = {
-  slug: "advenco-window-blinds-and-shutters-hull",
-  town: "Hull",
-  sourceUrl: "https://advencoblindsandshutters.co.uk/areas/advenco-window-blinds-and-shutters-hull/",
-  metaTitle: "Advenco Window Blinds and Shutters – Hull",
-  metaDescription:
-    "Bespoke vertical, wood venetian, roller, Roman, and skylight blinds in Hull, with free measuring, expert fitting, and on-site consultations.",
-
-  badgeLabel: "Hull",
-  heroHeading: "Advenco Blinds",
-  heroSubheading: "in Hull",
-  heroBody:
-    "Searching for premium, made-to-measure blinds in Hull? Advenco Window Blinds and Shutters in Hull offers a breathtaking collection of blinds to suit every window.",
-  heroImage: "/images/stock/photo-1735822083502-0c5fab870457.jpg",
-  heroImageAlt: "Blue café style shutters on a white house exterior",
-
-  introHeading: "Upgrade your windows and your style with Advenco Window Blinds and Shutters in Hull!",
-  introParagraphs: [
-    "Searching for premium, made-to-measure blinds in Hull? Look no further than Advenco Window Blinds and Shutters in Hull! Offering a breathtaking collection of blinds in Hull to suit every window. From sleek contemporary styles to timeless classics, our meticulously curated collection boasts something for everyone. Whether you crave the privacy of vertical blinds, the warmth of wood venetian blinds, or the light-filtering elegance of roller blinds in Hull, our friendly and knowledgeable team at Advenco Window Blinds and Shutters in Hull will guide you towards the perfect fit. Expert measuring and fitting ensure a flawless finish, while our unrivaled customer service guarantees a stress-free experience. We pride ourselves on using the finest materials, meticulous manufacturing techniques and personalized service to ensure every window in your Hull home is adorned with beauty and functionality. So, step into a world of light and shade, tailored to your unique vision, with Advenco Window Blinds and Shutters in Hull.",
+  "slug": "advenco-window-blinds-and-shutters-hull",
+  "town": "Hull",
+  "sourceUrl": "https://advencoblindsandshutters.co.uk/areas/advenco-window-blinds-and-shutters-hull/",
+  "metaTitle": "Blinds and Shutters in Hull | Advenco",
+  "metaDescription": "Explore blinds and shutters for your home in Hull. Contact Advenco for advice, a quote and measuring and fitting availability.",
+  "badgeLabel": "Areas we cover",
+  "heroHeading": "Blinds and Shutters",
+  "heroSubheading": "in Hull",
+  "heroBody": "Looking for blinds or shutters in Hull? Tell us about your windows and the rooms you are updating. We can help you compare styles and check measuring and fitting availability for your postcode.",
+  "heroImage": "/images/products/perfectfitshutter3.webp",
+  "heroImageAlt": "White framed shutters at a kitchen window and glazed doors",
+  "introHeading": "Choosing window coverings in Hull",
+  "introParagraphs": [
+    "Start with the room: how much daylight you want, when you need privacy and how you use the windows. Then compare the fabrics, finishes and fitting systems that suit those needs."
   ],
-
-  sections: [
+  "sections": [
     {
-      heading: "Blinds Crafted to Your Home's Uniqueness",
-      body: "Not all windows are created equal, and neither are your needs. Advenco Window Blinds and Shutters in Hull have bespoke blinds service caters to the diverse architectural styles and functional requirements of Hull homes. We collaborate with you to design and craft blinds that perfectly complement your space, be it a traditional bay window, a skylight, or an oddly shaped corner window. Let our expertise bring your vision to life with blinds that are as unique as your home.",
-      image: "/images/stock/photo-1728532966669-cde5cd5886a6.jpg",
-      imageAlt: "Bespoke blinds crafted for a Hull home",
-      imageLeft: true,
+      "heading": "Compare the styles",
+      "body": "Roller blinds offer a simple fabric finish, Roman blinds fold into soft pleats, and Venetian or vertical blinds let you adjust the angle of light. Plantation shutters are another option for adjustable light and privacy."
     },
     {
-      heading: "Elevate Your Business with Efficient Window Blind Solutions",
-      body: "Create a productive and professional environment in your office with Advenco Window Blinds and Shutter's practical window blinds solutions. Our durable blinds by Advenco Window Blinds and Shutters in Hull offer exceptional glare control, heat regulation, and privacy, ideal for meeting rooms, conference spaces, and open-plan offices. Choose from a variety of materials and styles to complement your brand aesthetic and enhance employee comfort.",
+      "heading": "Check your windows",
+      "body": "Bay windows, glazed doors and roof windows need different fitting arrangements. Perfect Fit systems are suitable only for compatible frames. Share photographs and any window model details with your enquiry."
     },
     {
-      heading: "Unveil Your Interior Vision: Blinds Tailored to Your Design Palette",
-      body: "At Advenco Window Blinds in Hull, we believe your windows deserve a touch of your unique style. Our bespoke blinds service lets you tailor every detail – from fabric and color to functionality and operation – to seamlessly blend with your unique interior design. Step into a world of design possibilities and let your windows tell your story.",
-    },
-    {
-      heading: "Ultimate Privacy and Light Control Vertical Blinds in Hull",
-      body: "Vertical blinds by Advenco Window Blinds in Hull are a perfect choice for patio doors and large windows. They offer exceptional privacy control and can be easily adjusted to manage the amount of light entering your space. With a variety of colors, textures, and materials to choose from, you can find vertical blinds that perfectly complement your style.",
-    },
-    {
-      heading: "Timeless Warmth and Beauty of Venetian Blinds in Hull",
-      body: "Wood venetian blinds by Advenco Window Blinds in Hull add a touch of timeless elegance and warmth to any room. They are available in a range of stains and finishes, so you can find the perfect match for your decor. Wood venetian blinds are also durable and easy to care for, making them a great investment for your home.",
-    },
-    {
-      heading: "Effortless Light Filtering and Modern Style of Roller Blinds in Hull",
-      body: "Roller blinds by Advenco Window Blinds in Hull are a popular choice for bedrooms and living rooms. They offer a sleek and modern look and are available in a variety of fabrics and colors. Roller blinds are also very easy to operate, making them a great choice for busy households.",
-    },
-    {
-      heading: "Sophisticated Ambiance and Luxury Roman Blinds in Hull",
-      body: "Roman blinds by Advenco Window Blinds in Hull add a touch of luxury and sophistication to any space. They are made from luxurious fabrics and feature elegant folds. Roman blinds by Advenco Window Blinds and Shutters in Hull are perfect for dressing up your windows and creating a dramatic statement.",
-    },
-    {
-      heading: "Control Light and Temperature with Skylight Blinds in Hull",
-      body: "Skylight blinds by Advenco Window Blinds in Hull are a must-have if you have a skylight in your home. They help to control the amount of light and heat entering your space, making your skylight more enjoyable year-round. Skylight blinds by Advenco Window Blinds and Shutters in Hull are also available in a variety of styles and colors to match your decor.",
-    },
-    {
-      heading: "Free Measuring & Expert Fitting for Perfect-Fit Blinds",
-      body: "Advenco Window Blinds and Shutters in Hull offers a hassle-free experience with free measuring and fitting services. Their expert team ensures precise measurements for a flawless fit, providing professional installation at no extra cost. This customer-centric approach allows clients to enjoy beautiful window treatments with confidence and peace of mind.",
-    },
-    {
-      heading: "Expert Design Advice at Your Doorstep: Free On-Site Window Blind Consultations",
-      body: "Discover the perfect blinds by Advenco Window Blinds and Shutters in Hull for your home with free on-site consultations from our expert team. We assess your space, discuss preferences, and showcase a diverse blind collection. Whether it's light control, privacy, or style, our consultants provide personalized advice, bringing a world of window blind possibilities to your doorstep.",
-    },
+      "heading": "Measuring, quotes and fitting",
+      "body": "Contact our team with your Hull postcode, the number of windows and your preferred style. We will explain the available appointments, the price and the fitting arrangements before you order."
+    }
   ],
-
-  closingBody:
-    "Your Window Blind Wish List Starts Here: Call Advenco Window Blinds and Shutters in Hull for Expert Guidance & Satisfaction Guaranteed. Tired of searching for window blinds that tick all your boxes? Let Advenco Window Blinds and Shutters in Hull be your one-stop shop! Our experienced team at Advenco Window Blinds and Shutters in Hull will guide you through our extensive collection, helping you find blinds that perfectly match your style, needs, and elegance. We'll answer all your questions, recommend the best options for your home, and ensure you make an informed decision. And the best part? Your satisfaction is guaranteed! If you're not completely happy, we'll work tirelessly to make it right. Contact us today and let's turn your window blind wish list into a beautiful reality! Visit our showroom or contact us today for your free consultation and experience the Advenco Window Blinds and Shutter's difference!",
+  "closingBody": "Use the form below to request advice or a quote. You can also call 0800 054 1880 or email info@advencoblindsandshutters.co.uk."
 };
 
 export default content;

@@ -1,31 +1,6 @@
-/**
- * ShuttersPage — Dedicated Template
- *
- * Mirrors the exact section order and layout of the source WordPress page
- * (advencoblindsandshutters.co.uk/shutters/) rebuilt in the new design
- * system (teal/graphite palette, Outfit/Space Grotesk fonts):
- *
- *  1. Navbar
- *  2. Solid dark hero — title only, no image (matches source: no hero image)
- *  3. "Full Height Shutters" — text-only, bullet list
- *  4. "Made in Britain" — text-only, bullet list
- *  5. "Tier on Tier Plantation Shutters" — text-only, no bullets
- *  6. "Café Style Shutters" — image LEFT, text RIGHT
- *  7. "Full Height Shutters" (2nd) — text LEFT, image RIGHT
- *  8. "Tier on Tier Shutters — Maximum Flexibility" — image LEFT, text RIGHT
- *  9. "Bay Window Shutters" — text LEFT, image RIGHT
- * 10. "Free Window Measuring and Shutter Fitting" — image LEFT, text RIGHT
- * 11. "Enhance Your Windows" — text LEFT, image RIGHT
- * 12. "Full Window Control" — text-only, bullet list
- * 13. ContactSection + Footer — reused site-wide
- *
- * The alternating image/text rhythm and section order match the source
- * page one-for-one; only the visual styling (colours, fonts, spacing) is
- * the new design system.
- */
-
-import Link from "next/link";
+// Shutters page: practical guidance and accurately described product photographs.
 import Image from "next/image";
+import Link from "next/link";
 import Navbar from "@/components/Navbar";
 import ContactSection from "@/components/ContactSection";
 import Footer from "@/components/Footer";

@@ -1,78 +1,36 @@
 import type { TownPageContent } from "./types";
 
-
 const content: TownPageContent = {
-  slug: "advenco-window-blinds-and-shutters-guildford",
-  town: "Guildford",
-  sourceUrl: "https://advencoblindsandshutters.co.uk/areas/advenco-window-blinds-and-shutters-guildford/",
-  metaTitle: "Advenco Window Blinds and Shutters – Guildford",
-  metaDescription:
-    "Custom vertical, roller, Venetian, and Perfect Fit blinds for Guildford homes and offices, with free consultation, motorisation, and repair services.",
-
-  badgeLabel: "Guildford",
-  heroHeading: "Advenco Blinds",
-  heroSubheading: "in Guildford",
-  heroBody:
-    "Looking to transform your windows in Guildford? Advenco Window Blinds and Shutters in Guildford offers a dazzling array of featured products, exceptional services, and custom-made blinds tailored to your unique needs.",
-  heroImage: "/images/stock/photo-1745761264415-6acbdb47a0c7.jpg",
-  heroImageAlt: "Close-up of wooden Venetian shutter slats on a balcony window",
-
-  introHeading: "Elevate Your Windows with Style and Precision: Unveiling Advenco Window Blinds and Shutters in Guildford",
-  introParagraphs: [
-    "Looking to transform your windows in Guildford? Advenco Window Blinds and Shutters in Guilford awaits! We offer a dazzling array of featured products, exceptional additional services, and custom-made blinds for homes and commercial buildings, all tailored to your unique needs and style. Whether you crave the clean lines of contemporary roller blinds in Guilford, the timeless elegance of Venetian slats, or the luxurious folds of Roman blinds in Guilford, Advenco Window Blinds and Shutters's diverse collection has the perfect solution to transform your space. Picture sun-drenched mornings greeted by vibrant vertical blinds in Guilford, cozy evenings bathed in the warm glow of blackout rollers in Guilford, or sleek office spaces empowered by adjustable Venetian blinds in Guilford. We cater to every taste and need, from child-safe Perfect Fit systems to motorized marvels that dance to your touch. Forget cookie-cutter solutions – at Advenco Window Blinds and Shutters in Guilford, we handcraft custom blinds to fit your windows like a glove, be it a charming bay window or a soaring expanse of glass. And our dedication doesn't stop at stunning products; we provide expert advice, meticulous installation, and even after-care services to keep your blinds looking their best for years to come. So, step into Advenco Window Blinds and Shutters in Guilford and let's unlock the magic of your windows together.",
+  "slug": "advenco-window-blinds-and-shutters-guildford",
+  "town": "Guildford",
+  "sourceUrl": "https://advencoblindsandshutters.co.uk/areas/advenco-window-blinds-and-shutters-guildford/",
+  "metaTitle": "Blinds and Shutters in Guildford | Advenco",
+  "metaDescription": "Explore blinds and shutters for your home in Guildford. Contact Advenco for advice, a quote and measuring and fitting availability.",
+  "badgeLabel": "Areas we cover",
+  "heroHeading": "Blinds and Shutters",
+  "heroSubheading": "in Guildford",
+  "heroBody": "Looking for blinds or shutters in Guildford? Tell us about your windows and the rooms you are updating. We can help you compare styles and check measuring and fitting availability for your postcode.",
+  "heroImage": "/images/products/perfectfitshutter3.webp",
+  "heroImageAlt": "White framed shutters at a kitchen window and glazed doors",
+  "introHeading": "Choosing window coverings in Guildford",
+  "introParagraphs": [
+    "Start with the room: how much daylight you want, when you need privacy and how you use the windows. Then compare the fabrics, finishes and fitting systems that suit those needs."
   ],
-
-  sections: [
+  "sections": [
     {
-      heading: "No Window at you Home Left Behind",
-      body: "Step into a world of window possibilities with Advenco Window Blinds and Shutters in Guilford. Ditch the one-size-fits-all approach and embrace blinds that seamlessly integrate with your home's unique character. Whether you're seeking the timeless elegance of bay window drapes or the contemporary chic of skylight blinds in Guilford, our expert design team and skilled craftsmen collaborate with you to bring your vision to life. From oddly shaped corners to soaring expanses of glass, no window is a challenge at Advenco Window Blinds and Shutters in Guilford. We specialize in crafting blinds that not only enhance your space's aesthetics but also cater to your functional needs. Imagine sun-drenched mornings greeted by perfectly fitted blinds in Guilford, cozy evenings bathed in the warm glow of custom blackout solutions, or child-safe havens secured with innovative Perfect Fit systems. At Advenco Window Blinds and Shutters in Guilford, your windows are our canvas, and your home's uniqueness is our inspiration.",
-      image: "/images/stock/photo-1711006295130-406e8e9057f2.jpg",
-      imageAlt: "Blinds fitted in a home living space",
-      imageLeft: true,
+      "heading": "Compare the styles",
+      "body": "Roller blinds offer a simple fabric finish, Roman blinds fold into soft pleats, and Venetian or vertical blinds let you adjust the angle of light. Plantation shutters are another option for adjustable light and privacy."
     },
     {
-      heading: "From Conference Rooms to Open-Plan Perfect Work Environment with Advenco Window Blinds and Shutters",
-      body: "Transform your business into a haven of productivity and professionalism with Advenco Window Blinds and Shutter's intelligent window blind solutions. Elevate your office space with durable blinds in Guilford that offer exceptional glare control, heat regulation, and privacy, ensuring optimal comfort and focus for your team. Whether you seek sleek blinds in Guilford for minimalist conference rooms or stylish options to complement your brand aesthetic, Advenco Window Blinds and Shutter's diverse collection caters to every need. Imagine well-lit meeting rooms bathed in the soft glow of adjustable venetian blinds in Guilford, open-plan offices empowered by motorized marvels that dance to your touch, or confidential conversations shielded by high-quality blackout solutions. At Advenco Window Blinds and Shutters in Guilford, we understand the critical role windows play in a successful business environment. Let us help you create the perfect work atmosphere that inspires, empowers, and reflects your brand identity.",
-      image: "/images/stock/photo-1600493867499-4882d15a30ad.jpg",
-      imageAlt: "Blinds fitted in a business/office setting",
-      imageLeft: false,
+      "heading": "Check your windows",
+      "body": "Bay windows, glazed doors and roof windows need different fitting arrangements. Perfect Fit systems are suitable only for compatible frames. Share photographs and any window model details with your enquiry."
     },
     {
-      heading: "Vertical Blinds in Guilford",
-      body: "Ideal for large windows, patio doors, and even awkward spaces, our vertical blinds by Advenco Window Blinds and Shutters in Guilford offer effortless light control and a touch of elegance. Choose from a variety of materials, textures, and colours to complement your décor.",
-    },
-    {
-      heading: "Roller Blinds in Guilford",
-      body: "Simple yet sophisticated, roller blinds by Advenco Window Blinds and Shutters in Guilford are a timeless classic. We at Advenco Window Blinds and Shutters in Guilford offer a vast selection of fabrics, including blackout options for ultimate privacy and light control, perfect for bedrooms and home cinemas.",
-    },
-    {
-      heading: "Venetian Blinds in Guilford",
-      body: "Offering unmatched versatility and adjustable light control, Venetian blinds by Advenco Window Blinds and Shutters in Guilford are a popular choice for offices, living rooms, and kitchens. Choose from aluminum, wood, or faux wood for a touch of classic charm or modern chic.",
-    },
-    {
-      heading: "Perfect Fit Blinds Guilford",
-      body: "Say goodbye to drilling with our innovative Perfect Fit blinds by Advenco Window Blinds and Shutters in Guilford! These clever systems clip directly onto your window frame, eliminating the need for brackets or screws, making them ideal for rented properties or period homes.",
-    },
-    {
-      heading: "Free Measuring and Consultation",
-      body: "Our experienced team at Advenco Window Blinds and Shutters in Guilford will visit your home or business to measure your windows and discuss your needs, offering expert advice and recommendations to find the perfect blind solution for your space.",
-    },
-    {
-      heading: "Motorisation and Automation",
-      body: "Upgrade your blinds and shutters in Guilford to the next level with convenient motorisation and automation options. Control your blinds with the touch of a button or even integrate them into your smart home system for effortless convenience.",
-    },
-    {
-      heading: "Blind Repairs and Cleaning",
-      body: "We offer comprehensive blind repair services to keep your existing blinds looking their best. Additionally, we provide professional blind cleaning to remove dust and grime, restoring their original vibrancy.",
-    },
-    {
-      heading: "Custom Blinds and Shutters in Guilford for Every Need",
-      body: "At Advenco Window Blinds and Shutters in Guilford, we believe that your windows deserve blinds that are as unique as your space. That's why we offer a wide range of customisation options, from choosing your preferred material and colour to selecting specific operating mechanisms and decorative trimmings. We can even create bespoke blinds to fit oddly shaped windows or specific design requirements, ensuring a perfect fit and seamless integration into your décor.",
-    },
+      "heading": "Measuring, quotes and fitting",
+      "body": "Contact our team with your Guildford postcode, the number of windows and your preferred style. We will explain the available appointments, the price and the fitting arrangements before you order."
+    }
   ],
-
-  closingBody:
-    "Whether you're a homeowner seeking to enhance your living space or a business owner looking for stylish and functional window solutions, Advenco Window Blinds and Shutters in Guilford is your trusted partner. Visit our showroom or contact us today for a free consultation and discover the perfect blinds to elevate your space.",
+  "closingBody": "Use the form below to request advice or a quote. You can also call 0800 054 1880 or email info@advencoblindsandshutters.co.uk."
 };
 
 export default content;

@@ -39,3 +39,10 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+# Tracked configuration template contains no credentials
+!.env.example
+
+# Browser test output
+/playwright-report/
+/test-results/

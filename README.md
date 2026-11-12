@@ -1,5 +1,9 @@
 This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
 
+## Quote emails with Resend
+
+Add `RESEND_API_KEY` to the root `.env.local` file and restart the server. The form sends enquiries to `info@advencoblindsandshutters.co.uk` from `website@advencoblindsandshutters.co.uk`, with the customer's address as Reply-To. Verify the sending domain in Resend before using the form. See [Resend setup](docs/resend-setup.md) for account setup, optional routing overrides and delivery checks.
+
 ## Getting Started
 
 First, run the development server:
@@ -21,6 +25,8 @@ You can start editing the page by modifying `app/page.tsx`. The page auto-update
 This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
 
 ## Learn More
+
+The website's [browser checks](docs/browser-checks.md) cover desktop Chrome and iPhone-sized WebKit. Run `npm run build` followed by `npm run test:browser` after installing the WebKit browser. [Image sources](docs/image-sources.md) records the licensed roof photograph, workspace image and fitting illustrations.
 
 To learn more about Next.js, take a look at the following resources:
 
