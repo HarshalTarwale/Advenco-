@@ -1,74 +1,36 @@
 import type { TownPageContent } from "./types";
 
-
 const content: TownPageContent = {
-  slug: "advenco-window-blinds-and-shutters-barlborough",
-  town: "Barlborough",
-  sourceUrl: "https://advencoblindsandshutters.co.uk/areas/advenco-window-blinds-and-shutters-barlborough/",
-  metaTitle: "Advenco Window Blinds and Shutters – Barlborough",
-  metaDescription:
-    "Bespoke made-to-measure blinds and shutters in Barlborough — vertical, wood venetian, roller, Roman, and skylight blinds, with free measuring and fitting.",
-
-  badgeLabel: "Barlborough",
-  heroHeading: "Advenco Blinds",
-  heroSubheading: "in Barlborough",
-  heroBody:
-    "Gone are the days of cookie-cutter window treatments. In Barlborough, Advenco Window Blinds and Shutters elevates your windows from mere openings to canvases for expressing your unique home's personality.",
-  heroImage: "/images/stock/photo-1728532966669-cde5cd5886a6.jpg",
-  heroImageAlt: "Warm wooden shutter slats beside a green plant",
-
-  introHeading: "Conquer Sunlight with Style: Unveiling Advenco Window Blinds and Shutters in Barlborough",
-  introParagraphs: [
-    "Gone are the days of cookie-cutter window treatments. In Barlborough, Advenco Window Blinds and Shutters elevates your windows from mere openings to canvases for expressing your unique home's personality. The company offers bespoke, made-to-measure blinds and shutters in Barlborough designed to fit various architectural styles. Services address charming cottage windows, grand bay windows, or skylights without requiring compromises on fit or style.",
+  "slug": "advenco-window-blinds-and-shutters-barlborough",
+  "town": "Barlborough",
+  "sourceUrl": "https://advencoblindsandshutters.co.uk/areas/advenco-window-blinds-and-shutters-barlborough/",
+  "metaTitle": "Blinds and Shutters in Barlborough | Advenco",
+  "metaDescription": "Explore blinds and shutters for your home in Barlborough. Contact Advenco for advice, a quote and measuring and fitting availability.",
+  "badgeLabel": "Areas we cover",
+  "heroHeading": "Blinds and Shutters",
+  "heroSubheading": "in Barlborough",
+  "heroBody": "Looking for blinds or shutters in Barlborough? Tell us about your windows and the rooms you are updating. We can help you compare styles and check measuring and fitting availability for your postcode.",
+  "heroImage": "/images/products/perfectfitshutter3.webp",
+  "heroImageAlt": "White framed shutters at a kitchen window and glazed doors",
+  "introHeading": "Choosing window coverings in Barlborough",
+  "introParagraphs": [
+    "Start with the room: how much daylight you want, when you need privacy and how you use the windows. Then compare the fabrics, finishes and fitting systems that suit those needs."
   ],
-
-  sections: [
+  "sections": [
     {
-      heading: "Unveiling Your Uniqueness",
-      body: "Every Barlborough home is like a fingerprint, unique in its architectural charm and functional needs. Bespoke services allow collaboration on design details including fabric textures and colours to functionality and operation. Examples include roller blinds for modern spaces and wood venetians for rustic kitchens.",
-      image: "/images/stock/photo-1603673319826-2f109cbf42aa.jpg",
-      imageAlt: "Modern living space fitted with roller blinds",
-      imageLeft: false,
+      "heading": "Compare the styles",
+      "body": "Roller blinds offer a simple fabric finish, Roman blinds fold into soft pleats, and Venetian or vertical blinds let you adjust the angle of light. Plantation shutters are another option for adjustable light and privacy."
     },
     {
-      heading: "Beyond the Home: Elevating Your Barlborough Business",
-      body: "Commercial applications are addressed, with a focus on creating a productive and professional environment. Services include durable blinds offering exceptional glare control, heat regulation, and privacy, suited for meeting rooms and open-plan offices.",
-      image: "/images/stock/photo-1710773697318-d50ff2492556.jpg",
-      imageAlt: "Office meeting room fitted with blinds",
-      imageLeft: true,
+      "heading": "Check your windows",
+      "body": "Bay windows, glazed doors and roof windows need different fitting arrangements. Perfect Fit systems are suitable only for compatible frames. Share photographs and any window model details with your enquiry."
     },
     {
-      heading: "Virtuosity of Vertical Blinds in Barlborough",
-      body: "Vertical blinds manage large windows and patio doors with exceptional privacy control and effortless light management.",
-    },
-    {
-      heading: "Warmth of Wood Venetian Blinds in Barlborough",
-      body: "These provide timeless elegance and natural charm in various stains and finishes.",
-    },
-    {
-      heading: "Effortless Roller Blinds in Barlborough",
-      body: "Described as the epitome of modern minimalism, roller blinds come in extensive fabric and color options.",
-    },
-    {
-      heading: "Rhapsody of Roman Blinds in Barlborough",
-      body: "Roman blinds feature sumptuous fabrics and elegant folds for luxury and sophistication.",
-    },
-    {
-      heading: "Serenity of Skylight Blinds in Barlborough",
-      body: "Skylight blinds provide complete control over light and temperature for year-round comfort.",
-    },
-    {
-      heading: "Expert Precision",
-      body: "No more measuring mishaps! Our free measuring and fitting service ensures a flawless fit, every time.",
-    },
-    {
-      heading: "Design at Your Doorstep",
-      body: "Our expert team members assess spaces and showcase our collections at customer locations across Barlborough.",
-    },
+      "heading": "Measuring, quotes and fitting",
+      "body": "Contact our team with your Barlborough postcode, the number of windows and your preferred style. We will explain the available appointments, the price and the fitting arrangements before you order."
+    }
   ],
-
-  closingBody:
-    "Let Advenco Window Blinds and Shutters in Barlborough turn your window wish list into reality. Our comprehensive service and satisfaction guarantee mean you can trust us to get it right — contact us today to transform your window treatment preferences into reality.",
+  "closingBody": "Use the form below to request advice or a quote. You can also call 0800 054 1880 or email info@advencoblindsandshutters.co.uk."
 };
 
 export default content;

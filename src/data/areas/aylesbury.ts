@@ -1,71 +1,36 @@
 import type { TownPageContent } from "./types";
 
-
 const content: TownPageContent = {
-  slug: "advenco-window-blinds-and-shutters-aylesbury",
-  town: "Aylesbury",
-  sourceUrl: "https://advencoblindsandshutters.co.uk/areas/advenco-window-blinds-and-shutters-aylesbury/",
-  metaTitle: "Advenco Window Blinds and Shutters – Aylesbury",
-  metaDescription:
-    "Roller, vertical, Venetian, shutters, blackout, and thermal blinds in Aylesbury for homes and businesses, with expert consultation and installation.",
-
-  badgeLabel: "Aylesbury",
-  heroHeading: "Advenco Blinds",
-  heroSubheading: "in Aylesbury",
-  heroBody:
-    "Advenco Window Blinds and Shutters in Aylesbury isn't just about keeping the sun out or adding privacy. We're about transforming your windows into the focal point of your home, enhancing both aesthetics and functionality.",
-  heroImage: "/images/stock/photo-1587475240624-96f0e3dfd2bf.jpg",
-  heroImageAlt: "Dark tier-on-tier shutters framing an interior window with an ocean view",
-
-  introHeading: "Brighten Your Home with Advenco Window Blinds and Shutters: Your Guide to Style and Comfort in Aylesbury",
-  introParagraphs: [
-    "Advenco Window Blinds and Shutters in Aylesbury isn't just about keeping the sun out or adding privacy. We're about transforming your windows into the focal point of your home, enhancing both the aesthetics and functionality of your space. We offer a wide range of blinds, shutters, and awnings to suit every taste and budget. Whether you're drawn to the timeless elegance of vertical blinds, the contemporary sleekness of Venetian blinds, or the practical charm of roller blinds, Advenco Window Blinds and Shutters in Aylesbury has something for you. We boast a diverse collection of materials, textures, and colours, from luxurious wood and woven fabrics to sleek PVC and energy-efficient aluminium. And for that extra touch of Aylesbury flair, why not explore our countryside-inspired designs?",
+  "slug": "advenco-window-blinds-and-shutters-aylesbury",
+  "town": "Aylesbury",
+  "sourceUrl": "https://advencoblindsandshutters.co.uk/areas/advenco-window-blinds-and-shutters-aylesbury/",
+  "metaTitle": "Blinds and Shutters in Aylesbury | Advenco",
+  "metaDescription": "Explore blinds and shutters for your home in Aylesbury. Contact Advenco for advice, a quote and measuring and fitting availability.",
+  "badgeLabel": "Areas we cover",
+  "heroHeading": "Blinds and Shutters",
+  "heroSubheading": "in Aylesbury",
+  "heroBody": "Looking for blinds or shutters in Aylesbury? Tell us about your windows and the rooms you are updating. We can help you compare styles and check measuring and fitting availability for your postcode.",
+  "heroImage": "/images/products/perfectfitshutter3.webp",
+  "heroImageAlt": "White framed shutters at a kitchen window and glazed doors",
+  "introHeading": "Choosing window coverings in Aylesbury",
+  "introParagraphs": [
+    "Start with the room: how much daylight you want, when you need privacy and how you use the windows. Then compare the fabrics, finishes and fitting systems that suit those needs."
   ],
-
-  sections: [
+  "sections": [
     {
-      heading: "Window Treatments for Homes in Aylesbury",
-      body: "At Advenco Window Blinds in Aylesbury, we understand that your home is your sanctuary. We offer a variety of window treatments that can help you create a warm and inviting atmosphere while also providing privacy and light control. The epitome of versatility, roller blinds by Advenco Window Blinds in Aylesbury come in a breathtaking array of colours, textures, and patterns. Blackout fabrics ensure blissful sleep in bedrooms, while light, airy materials bathe living areas in natural warmth. Ideal for large windows, patio doors, and even sliding glass doors, vertical blinds by Advenco Window Blinds in Aylesbury come in a plethora of materials and colours. We offer unparalleled privacy and sun protection while still allowing you to enjoy the view. Vertical blinds by Advenco Window Blinds in Aylesbury are a practical choice for living areas, sunrooms, and even conservatories, adding a touch of contemporary elegance.",
-      image: "/images/stock/photo-1757452608866-0b9c2f3e2d6b.jpg",
-      imageAlt: "Living room styled with window blinds",
-      imageLeft: false,
+      "heading": "Compare the styles",
+      "body": "Roller blinds offer a simple fabric finish, Roman blinds fold into soft pleats, and Venetian or vertical blinds let you adjust the angle of light. Plantation shutters are another option for adjustable light and privacy."
     },
     {
-      heading: "Transform Your Aylesbury Business",
-      body: "First impressions matter, and your window treatments can play a big role in making a good impression on your clients or customers. At Advenco Window Blinds and Shutters in Aylesbury, we offer a variety of window treatments that can help you create a professional and inviting atmosphere in your business. Venetian blinds by Advenco Window Blinds in Aylesbury translate their functionality brilliantly into the business world. Opt for sleek aluminium or faux wood options for a modern feel in offices and reception areas, or go for warm wood tones for a more traditional touch in conference rooms. Their excellent light control and privacy make them ideal for presentations and focused work environments. Elevate your business with the timeless elegance of shutters by Advenco Window Blinds and Shutters in Aylesbury. Crafted from wood or faux wood, they offer excellent insulation and noise reduction, making them ideal for creating a comfortable and productive work environment, perfect for executive offices, meeting rooms, and even high-end boutiques.",
+      "heading": "Check your windows",
+      "body": "Bay windows, glazed doors and roof windows need different fitting arrangements. Perfect Fit systems are suitable only for compatible frames. Share photographs and any window model details with your enquiry."
     },
     {
-      heading: "Blackout Blinds in Aylesbury",
-      body: "Achieve total darkness for bedrooms or home cinema setups with our blackout blinds available at Advenco Window Blinds in Aylesbury, perfect for shift workers or light-sensitive sleepers.",
-    },
-    {
-      heading: "Thermal Blinds in Aylesbury",
-      body: "Keep your Aylesbury home cool in summer and warm in winter with our energy-efficient thermal blinds available at Advenco Window Blinds in Aylesbury, helping you save on energy bills.",
-    },
-    {
-      heading: "Privacy Blinds in Aylesbury",
-      body: "Maintain your privacy while still enjoying natural light with our stylish and effective privacy blinds available at Advenco Window Blinds and Shutters in Aylesbury, ideal for bathrooms and living areas.",
-    },
-    {
-      heading: "Child-Safe Blinds in Aylesbury",
-      body: "Ensure your little ones' safety with our child-safe blind options, featuring cordless or breakaway mechanisms.",
-    },
-    {
-      heading: "Beyond Aesthetics: Function at its Finest",
-      body: "At Advenco Window Blinds and Shutters in Aylesbury, we know functionality is just as important as style. That's why we offer a range of features to enhance your comfort and control. Opt for motorized blinds available at Advenco Window Blinds and Shutters in Aylesbury for effortless light and privacy management, or choose blackout blinds for a peaceful night's sleep. We even have child-safe options for added peace of mind.",
-    },
-    {
-      heading: "Expert Consultation",
-      body: "Unsure which blinds suit your needs? Advenco Window Blinds and Shutter's friendly and knowledgeable staff is always happy to offer personalized advice, helping you find the perfect solution for your home.",
-    },
-    {
-      heading: "Expert Installation and Impeccable Service",
-      body: "Our commitment to excellence extends beyond our products. Our team at Advenco Window Blinds and Shutters in Aylesbury of experienced and insured installers will ensure your blinds are fitted flawlessly, leaving you with nothing to do but enjoy the view (or shut it out, if that's your preference!). And if you ever need after-sales service, we're just a phone call away.",
-    },
+      "heading": "Measuring, quotes and fitting",
+      "body": "Contact our team with your Aylesbury postcode, the number of windows and your preferred style. We will explain the available appointments, the price and the fitting arrangements before you order."
+    }
   ],
-
-  closingBody:
-    "What sets Advenco Window Blinds and Shutters in Aylesbury apart? It's our unwavering commitment to quality, service, and customer satisfaction. We use only the finest materials and prioritize craftsmanship, ensuring your blinds stand the test of time. Our friendly team is passionate about helping you create the perfect window treatments for your home, offering expert guidance and impeccable service every step of the way. Visit Advenco Window Blinds and Shutters in Aylesbury today and discover a world of possibilities for your windows. With our extensive selection, expert advice, and commitment to quality, we'll help you create a space that is both beautiful and functional.",
+  "closingBody": "Use the form below to request advice or a quote. You can also call 0800 054 1880 or email info@advencoblindsandshutters.co.uk."
 };
 
 export default content;

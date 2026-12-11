@@ -1,66 +1,36 @@
 import type { TownPageContent } from "./types";
 
-
 const content: TownPageContent = {
-  slug: "advenco-window-blinds-and-shutters-slough",
-  town: "Slough",
-  sourceUrl: "https://advencoblindsandshutters.co.uk/areas/advenco-window-blinds-and-shutters-slough/",
-  metaTitle: "Advenco Window Blinds and Shutters – Slough",
-  metaDescription:
-    "Venetian, roller, and Roman blinds for Slough homes and offices, with free in-home consultations and professional measuring and fitting.",
-
-  badgeLabel: "Slough",
-  heroHeading: "Advenco Blinds",
-  heroSubheading: "in Slough",
-  heroBody:
-    "Envision your Slough residence bathed in the gentle glow of sunlight, streaming through exquisitely adorned windows. This is the enchantment woven by Advenco Window Blinds and Shutters in Slough.",
-  heroImage: "/images/stock/photo-1735822083502-0c5fab870457.jpg",
-  heroImageAlt: "Blue café style shutters on a white house exterior",
-
-  introHeading: "Revel in Slough's Radiant Window Elegance: Discover the Splendor of Advenco Window Blinds and Shutters in Slough",
-  introParagraphs: [
-    "Envision your Slough residence bathed in the gentle glow of sunlight, streaming through exquisitely adorned windows. Bid farewell to uninspiring curtains and bare glass, and welcome a harmonious interplay of light, sophistication, and practicality. This is the enchantment woven by Advenco Window Blinds and Shutters in Slough, a sanctuary dedicated to metamorphosing homes into refined sanctuaries of grace and coziness. No longer a mundane task, adorning your windows becomes an experience at Advenco Window Blinds in Slough – a place where traditional favorites like Venetian blinds seamlessly coexist with contemporary wonders like roller blinds. Each blind by Advenco Window Blinds and Shutters in Slough is a work of precision, a symbol of quality and meticulous attention, all while embracing a touch of modern elegance. Advenco Window Blinds and Shutters in Slough is more than just a purveyor of window coverings; it's an entrance to reshaping your living space into a haven of personalized expression, privacy, and comfort. Advenco Window Blinds and Shutters in Slough understands the essence of this transformation and presents a stunning assortment of blinds and Shutters in Slough to cater to every taste and requirement. Whether you seek the ideal finishing touch for your living space or a secure haven for a child's room, each blind in Slough narrates a tale of quality and care. In areas prone to moisture, these blinds in Slough stand as resilient guardians for your kitchen and bathroom, while blackout fabrics weave cocoons of serenity in the bedroom. Yet, Advenco Window Blinds and Shutter's artistry extends far beyond the domestic domain.",
+  "slug": "advenco-window-blinds-and-shutters-slough",
+  "town": "Slough",
+  "sourceUrl": "https://advencoblindsandshutters.co.uk/areas/advenco-window-blinds-and-shutters-slough/",
+  "metaTitle": "Blinds and Shutters in Slough | Advenco",
+  "metaDescription": "Explore blinds and shutters for your home in Slough. Contact Advenco for advice, a quote and measuring and fitting availability.",
+  "badgeLabel": "Areas we cover",
+  "heroHeading": "Blinds and Shutters",
+  "heroSubheading": "in Slough",
+  "heroBody": "Looking for blinds or shutters in Slough? Tell us about your windows and the rooms you are updating. We can help you compare styles and check measuring and fitting availability for your postcode.",
+  "heroImage": "/images/products/perfectfitshutter3.webp",
+  "heroImageAlt": "White framed shutters at a kitchen window and glazed doors",
+  "introHeading": "Choosing window coverings in Slough",
+  "introParagraphs": [
+    "Start with the room: how much daylight you want, when you need privacy and how you use the windows. Then compare the fabrics, finishes and fitting systems that suit those needs."
   ],
-
-  sections: [
+  "sections": [
     {
-      heading: "Expanding Beyond the Living Quarters: Elevate Your Dining Experience",
-      body: "The magic of Advenco Window Blinds and Shutter in Slough transcends the confines of living rooms and bedrooms. Discover the perfect blinds for your Slough kitchen, bathroom, or even your conservatory. With moisture-resistant options ensuring functionality in humid environments and child-safe blinds providing peace of mind for families at Advenco Window Blinds and Shutters in Slough bringing transformation to every corner of your home. Turn your Slough dining space into a retreat for delightful meals with Roman blinds in Slough introduce warmth and texture, fostering an intimate ambiance. For more expansive areas, consider the drama and versatility of panel blinds in Slough, enabling you to partition spaces or maintain a seamless flow. And for that coveted outdoor patio feel, explore woven blinds in Slough or solar shades that filter harsh sunlight while allowing in the refreshing breeze.",
-      image: "/images/stock/photo-1688818228795-d465bf6e3c35.jpg",
-      imageAlt: "Blinds elevating a Slough dining experience",
-      imageLeft: true,
+      "heading": "Compare the styles",
+      "body": "Roller blinds offer a simple fabric finish, Roman blinds fold into soft pleats, and Venetian or vertical blinds let you adjust the angle of light. Plantation shutters are another option for adjustable light and privacy."
     },
     {
-      heading: "Privacy & Productivity in Busy Offices: A Balance of Serenity and Focus",
-      body: "Slough's bustling offices demand both privacy and concentration. Advenco Window Blinds in Slough recognizes this need, presenting roller blinds with a sleek aesthetic in diverse materials. Blackout fabrics ensure undivided focus, while light-filtering options sustain a connection to the outside world. For a touch of opulence, contemplate plantation shutters by Advenco Window Blinds in Slough, emanating timeless grace with superior light control.",
-      image: "/images/stock/photo-1603673319826-2f109cbf42aa.jpg",
-      imageAlt: "Blinds providing privacy and productivity in a Slough office",
-      imageLeft: false,
+      "heading": "Check your windows",
+      "body": "Bay windows, glazed doors and roof windows need different fitting arrangements. Perfect Fit systems are suitable only for compatible frames. Share photographs and any window model details with your enquiry."
     },
     {
-      heading: "Timeless Opulence",
-      body: "Radiating classical charm, these blinds and shutters in Slough offer precise control over light and privacy. Whether crafted from wood, faux wood, or aluminum, they effortlessly integrate into any decor, displaying versatility and timeless style.",
-    },
-    {
-      heading: "Minimalist Marvels",
-      body: "Blending simplicity with sleekness, these single-sheet fabric blinds by Advenco Window Blinds in Slough create clean lines and streamlined beauty. Explore a vast palette of colors, patterns, and even blackout options to match your every requirement at Advenco Window Blinds and Shutters in Slough.",
-    },
-    {
-      heading: "Cascading Splendor",
-      body: "Infuse your space with a touch of luxury. When raised, the fabric panels of these blinds by Advenco Window Blinds in Slough fold gracefully, crafting a cascading masterpiece. From linen and silk to blackout fabrics, they reign as the undisputed royalty of bedrooms and living rooms.",
-    },
-    {
-      heading: "Free Consultations",
-      body: "Embark on a personalized journey by scheduling a free in-home consultation with a Advenco Window Blinds and Shutter's expert. They will take measurements, understand your needs, and recommend the perfect blinds for your space – a tailor-made harmony for your windows.",
-    },
-    {
-      heading: "Professional Measuring and Fitting",
-      body: "Ensure flawless installation with Advenco Window Blinds and Shutters in Slough measuring and fitting services. Let the professionals guarantee that your blinds in Slough resonate with their most beautiful tune.",
-    },
+      "heading": "Measuring, quotes and fitting",
+      "body": "Contact our team with your Slough postcode, the number of windows and your preferred style. We will explain the available appointments, the price and the fitting arrangements before you order."
+    }
   ],
-
-  closingBody:
-    "At Advenco Window Blinds and Shutters in Slough, they not only cover windows; they metamorphose them. These blinds in Slough transcend mere functionality, embodying professionalism, and a commitment to quality. So, bid farewell to drafty curtains and allow Advenco Window Blinds and Shutters in Slough to paint your Slough haven with the ideal fusion of light, privacy, and style. Visit our showroom or contact us today for your free consultation and experience the Advenco Window Blinds and Shutter's difference!",
+  "closingBody": "Use the form below to request advice or a quote. You can also call 0800 054 1880 or email info@advencoblindsandshutters.co.uk."
 };
 
 export default content;

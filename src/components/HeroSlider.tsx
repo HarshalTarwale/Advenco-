@@ -1,105 +1,27 @@
-/**
- * Hero Component — Advenco Blinds & Shutters
- *
- * Single full-width hero image with headline, body copy and two CTAs.
- * While the Christmas theme is on (src/data/seasonalTheme.ts) it shows a
- * festive room photo with gentle snowfall.
- */
-
+import Image from "next/image";
 import Link from "next/link";
 import Snowfall from "@/components/Snowfall";
 import { seasonalTheme } from "@/data/seasonalTheme";
 
-const standardImage = {
-  src: "/images/stock/photo-1758448756207-54505680d130.jpg",
-  alt: "Transform Your Space with Elegance — Advenco Blinds",
-};
-
 export default function HeroSlider() {
-  const image = seasonalTheme.enabled
-    ? { src: seasonalTheme.heroImage, alt: seasonalTheme.heroAlt }
-    : standardImage;
-
   return (
-    <section
-      id="hero"
-      className="relative w-full h-[80vh] min-h-[560px] max-h-[900px] overflow-hidden"
-      aria-label="Hero section"
-    >
-      {/* Background image */}
-      <div
-        role="img"
-        aria-label={image.alt}
-        className="absolute inset-0 bg-cover bg-center"
-        style={{ backgroundImage: `url(${image.src})` }}
-      />
-
-      {/* Dark overlay for text legibility */}
-      <div
-        className="absolute inset-0 bg-gradient-to-r from-black/60 via-black/40 to-black/10"
-        aria-hidden="true"
-      />
-
-      {/* Christmas snowfall */}
+    <section id="hero" className="relative isolate flex min-h-[620px] items-center overflow-hidden bg-advenco-graphite lg:min-h-[720px]">
+      <Image
+        src={seasonalTheme.enabled ? seasonalTheme.heroImage : "/images/hero/advenco-hero-shutters.webp"}
+        alt={seasonalTheme.enabled ? seasonalTheme.heroAlt : "Living room with white plantation shutters"}
+        fill sizes="100vw" preload className="object-cover" />
+      <div className="absolute inset-0 bg-gradient-to-r from-black/85 via-black/65 to-black/20" />
       {seasonalTheme.enabled && <Snowfall />}
-
-      {/* Hero content */}
-      <div className="relative z-10 h-full flex flex-col justify-center px-6 sm:px-12 lg:px-20 max-w-7xl mx-auto">
+      <div className="relative z-10 mx-auto w-full max-w-7xl px-6 py-20 sm:px-12 lg:px-20">
         {seasonalTheme.enabled && (
-          <p className="text-[#f2d49b] text-lg sm:text-xl font-medium mb-3 animate-fade-in-up">
-            &#10052; {seasonalTheme.saleText}
-          </p>
+          <p className="mb-3 text-lg font-medium text-[#f2d49b] sm:text-xl">&#10052; {seasonalTheme.saleText}</p>
         )}
-
-        <p
-          className="text-white/70 text-[11px] sm:text-xs font-normal tracking-[0.25em] uppercase mb-5 animate-fade-in-up"
-          style={{ animationFillMode: "both", fontFamily: "var(--font-body, 'Space Grotesk', sans-serif)" }}
-        >
-          Premium Blinds &amp; Shutters &mdash; Made in Britain
-        </p>
-
-        <h1
-          className="text-white animate-fade-in-up delay-100 mb-6 leading-[1.15]"
-          style={{
-            fontFamily: "var(--font-heading, 'Outfit', sans-serif)",
-            fontSize: "clamp(2.25rem, 5vw, 4.5rem)",
-            animationFillMode: "both",
-          }}
-        >
-          <span style={{ fontWeight: 300, display: "block" }}>Transform Your Space with</span>
-          <span style={{ fontWeight: 700, fontStyle: "italic", display: "block" }}>Elegance</span>
-        </h1>
-
-        <p
-          className="text-white/80 text-sm sm:text-base max-w-lg mb-9 leading-relaxed animate-fade-in-up delay-200"
-          style={{ animationFillMode: "both", fontFamily: "var(--font-body, 'Space Grotesk', sans-serif)", fontWeight: 400 }}
-        >
-          Discover premium window blinds and shutters that blend style, innovation, and comfort to elevate your home.
-        </p>
-
-        <div className="flex flex-wrap gap-4 animate-fade-in-up delay-300" style={{ animationFillMode: "both" }}>
-          {/* Primary CTA — scrolls to the on-page "Get In Touch" quote form */}
-          <Link
-            id="hero-design-your-view-btn"
-            href="#contact"
-            className="flex items-center gap-2 px-7 py-3.5 bg-[#00aeef] hover:bg-[#0099d4] text-white text-sm font-bold tracking-widest uppercase transition-colors rounded-sm"
-          >
-            Design Your View
-            <svg className="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={2} aria-hidden="true">
-              <path strokeLinecap="round" strokeLinejoin="round" d="M13 7l5 5m0 0l-5 5m5-5H6" />
-            </svg>
-          </Link>
-
-          {/* Secondary CTA — external shop link */}
-          <a
-            id="hero-explore-collection-btn"
-            href="https://www.onlineblindsexpress.co.uk/"
-            target="_blank"
-            rel="noopener noreferrer"
-            className="flex items-center gap-2 px-7 py-3.5 bg-white hover:bg-gray-50 text-[#1e293b] text-sm font-bold tracking-widest uppercase transition-colors rounded-sm"
-          >
-            Explore Collection
-          </a>
+        <p className="mb-5 text-xs font-semibold uppercase tracking-[0.2em] text-white/80">Advenco Blinds &amp; Shutters</p>
+        <h1 className="max-w-3xl font-heading text-4xl font-light leading-tight text-white sm:text-5xl lg:text-6xl">Find the Right Blinds and Shutters <span className="block font-bold italic">for Your Home</span></h1>
+        <p className="mt-7 max-w-xl text-base leading-relaxed text-white/85 sm:text-lg">Explore styles, colours, fabrics and finishes to suit your home, with made-to-measure options for a range of windows. Our team can help you choose what works best for your room.</p>
+        <div className="mt-9 flex flex-wrap gap-4">
+          <Link href="#made-to-measure" className="rounded-sm bg-advenco-teal px-7 py-4 text-sm font-bold text-white transition-colors hover:bg-advenco-teal-dark">View Our Blinds</Link>
+          <Link href="#contact" className="rounded-sm bg-white px-7 py-4 text-sm font-bold text-advenco-graphite transition-colors hover:bg-slate-100">Request a Quote</Link>
         </div>
       </div>
     </section>
