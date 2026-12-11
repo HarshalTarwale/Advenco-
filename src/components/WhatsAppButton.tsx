@@ -10,7 +10,7 @@
 
 import { useState, FormEvent } from "react";
 
-const WHATSAPP_NUMBER = "7478664889";
+const WHATSAPP_NUMBER = "447478664889";
 
 export default function WhatsAppButton() {
   const [open, setOpen] = useState(false);
@@ -78,7 +78,7 @@ export default function WhatsAppButton() {
               onChange={(e) => setMessage(e.target.value)}
               placeholder="hi"
               aria-label="Your WhatsApp message"
-              className="flex-1 min-w-0 bg-advenco-alabaster rounded-full px-4 py-2.5 text-sm text-advenco-graphite-mid placeholder:text-advenco-muted focus:outline-none focus:ring-2 focus:ring-[#25D366]/40"
+              className="flex-1 min-w-0 bg-advenco-alabaster rounded-full px-4 py-2.5 text-base sm:text-sm text-advenco-graphite-mid placeholder:text-advenco-muted focus:outline-none focus:ring-2 focus:ring-[#25D366]/40"
               autoFocus
             />
             <button

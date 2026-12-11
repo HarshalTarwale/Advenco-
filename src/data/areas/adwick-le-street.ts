@@ -1,76 +1,36 @@
 import type { TownPageContent } from "./types";
 
-
 const content: TownPageContent = {
-  slug: "advenco-window-blinds-and-shutters-adwick-le-street",
-  town: "Adwick le Street",
-  sourceUrl:
-    "https://advencoblindsandshutters.co.uk/areas/advenco-window-blinds-and-shutters-adwick-le-street/",
-  metaTitle: "Advenco Window Blinds and Shutters – Adwick le Street",
-  metaDescription:
-    "Bespoke vertical, roller, Venetian, Roman, and Perfect Fit blinds in Adwick le Street, with free consultations and expert installation from Advenco.",
-
-  badgeLabel: "Adwick le Street",
-  heroHeading: "Advenco Blinds",
-  heroSubheading: "in Adwick le Street",
-  heroBody:
-    "Do your windows yearn for a touch of magic? Advenco Window Blinds and Shutters in Adwick le Street is here to transform your panes from wallflowers to dazzling showstoppers, with custom blind solutions for every window shape.",
-  heroImage: "/images/stock/photo-1696123460860-db4ba71573b8.jpg",
-  heroImageAlt: "Dark exterior shutters on a modern apartment balcony",
-
-  introHeading: "Advenco Window Blinds and Shutters – Adwick le Street's Bespoke Masters of Window Magic",
-  introParagraphs: [
-    "Do your windows yearn for a touch of magic? Buckle up, Adwick le Street, because Advenco Window Blinds and Shutters in Adwick le Street is here to transform your panes from wallflowers to dazzling showstoppers! We offer custom blind solutions and materials including Venetian blinds and Roman shades, plus Perfect Fit blinds for unusual window shapes.",
+  "slug": "advenco-window-blinds-and-shutters-adwick-le-street",
+  "town": "Adwick le Street",
+  "sourceUrl": "https://advencoblindsandshutters.co.uk/areas/advenco-window-blinds-and-shutters-adwick-le-street/",
+  "metaTitle": "Blinds and Shutters in Adwick le Street | Advenco",
+  "metaDescription": "Explore blinds and shutters for your home in Adwick le Street. Contact Advenco for advice, a quote and measuring and fitting availability.",
+  "badgeLabel": "Areas we cover",
+  "heroHeading": "Blinds and Shutters",
+  "heroSubheading": "in Adwick le Street",
+  "heroBody": "Looking for blinds or shutters in Adwick le Street? Tell us about your windows and the rooms you are updating. We can help you compare styles and check measuring and fitting availability for your postcode.",
+  "heroImage": "/images/products/perfectfitshutter3.webp",
+  "heroImageAlt": "White framed shutters at a kitchen window and glazed doors",
+  "introHeading": "Choosing window coverings in Adwick le Street",
+  "introParagraphs": [
+    "Start with the room: how much daylight you want, when you need privacy and how you use the windows. Then compare the fabrics, finishes and fitting systems that suit those needs."
   ],
-
-  sections: [
+  "sections": [
     {
-      heading: "From Bland to Grand: A Symphony of Light and Design",
-      body: "Blackout rollers keep bedrooms and cinema rooms dark, while custom-printed blinds bring character to children's rooms. Our range includes Venetian blinds, Roman blinds, and Perfect Fit blinds that eliminate the need for drilling entirely.",
-      image: "/images/2024/10/High-Quality-Materials-with-Price-Match-Guarantee-768x512.webp",
-      imageAlt: "High quality blind materials with price match guarantee",
-      imageLeft: false,
+      "heading": "Compare the styles",
+      "body": "Roller blinds offer a simple fabric finish, Roman blinds fold into soft pleats, and Venetian or vertical blinds let you adjust the angle of light. Plantation shutters are another option for adjustable light and privacy."
     },
     {
-      heading: "Elevate Your Business: Where Productivity Meets Panache",
-      body: "For Adwick le Street offices, we offer adjustable Venetian blinds, motorized blinds, and durable materials for glare reduction and noise control, including aluminum and wooden blind options.",
-      image:
-        "/images/2024/10/Perfect-Fit-Kitchen-Window-Blinds-in-the-UK-for-All-Window-Types-and-Sizes-768x513.webp",
-      imageAlt: "Perfect Fit kitchen window blinds",
-      imageLeft: true,
+      "heading": "Check your windows",
+      "body": "Bay windows, glazed doors and roof windows need different fitting arrangements. Perfect Fit systems are suitable only for compatible frames. Share photographs and any window model details with your enquiry."
     },
     {
-      heading: "Embrace Panoramic Elegance of Vertical Blinds in Adwick le Street",
-      body: "Vertical blinds are ideal for large windows, patio doors, and awkward spaces, offering excellent light control for any room.",
-    },
-    {
-      heading: "Effortless Chic of Roller Blinds in Adwick le Street",
-      body: "Roller blinds are offered in various fabrics, including blackout options for bedrooms and home cinemas.",
-    },
-    {
-      heading: "Adjustable Light, Timeless Charm of Venetian Blinds in Adwick le Street",
-      body: "Venetian blinds are available in aluminum, wood, or faux wood, suited to offices, living rooms, and kitchens.",
-    },
-    {
-      heading: "Add a Touch of Luxury with Every Fold of Roman Blinds in Adwick le Street",
-      body: "Roman blinds are elegant and available in multiple fabrics and colors, suitable for dining rooms, living rooms, and bedrooms.",
-    },
-    {
-      heading: "Innovation Meets Style for Windows of All Shapes with Perfect Fit Blinds in Adwick le Street",
-      body: "Perfect Fit blinds clip to window frames without drilling, making them ideal for rented properties and period homes.",
-    },
-    {
-      heading: "Expertise at Your Fingertips",
-      body: "We offer free home consultations where our team discusses your needs, preferences, and budget while taking precise measurements.",
-    },
-    {
-      heading: "Effortless Elegance with Expert Installation",
-      body: "Our professional installation services ensure your blinds are properly fitted and functioning perfectly from day one.",
-    },
+      "heading": "Measuring, quotes and fitting",
+      "body": "Contact our team with your Adwick le Street postcode, the number of windows and your preferred style. We will explain the available appointments, the price and the fitting arrangements before you order."
+    }
   ],
-
-  closingBody:
-    "Beyond the ordinary, we craft bespoke blind solutions for every unique Adwick le Street home, catering to unusual shapes and angles. Visit our showroom or contact us for a free consultation and let's turn your window vision into reality.",
+  "closingBody": "Use the form below to request advice or a quote. You can also call 0800 054 1880 or email info@advencoblindsandshutters.co.uk."
 };
 
 export default content;

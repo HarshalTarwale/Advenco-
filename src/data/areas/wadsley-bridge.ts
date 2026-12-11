@@ -1,74 +1,36 @@
 import type { TownPageContent } from "./types";
 
-
 const content: TownPageContent = {
-  slug: "advenco-window-blinds-and-shutters-wadsley-bridge",
-  town: "Wadsley bridge",
-  sourceUrl: "https://advencoblindsandshutters.co.uk/areas/advenco-window-blinds-and-shutters-wadsley-bridge/",
-  metaTitle: "Advenco Window Blinds and Shutters – Wadsley Bridge",
-  metaDescription:
-    "Bespoke vertical, wood venetian, roller, and Roman blinds in Wadsley Bridge, with free on-site consultations and expert measuring and fitting.",
-
-  badgeLabel: "Wadsley Bridge",
-  heroHeading: "Advenco Blinds",
-  heroSubheading: "in Wadsley Bridge",
-  heroBody:
-    "Seeking exquisite window blinds that perfectly capture Wadsley Bridge's elegance? Advenco Window Blinds and Shutters brings a captivating collection curated for every home.",
-  heroImage: "/images/stock/photo-1710773697318-d50ff2492556.jpg",
-  heroImageAlt: "White plantation shutters beside a sofa with red and white cushions",
-
-  introHeading: "Elevate your home windows with Advenco Window Blinds and Shutters in Wadsley Bridge",
-  introParagraphs: [
-    "Seeking exquisite window blinds that perfectly capture Wadsley bridge's elegance? Look no further than Advenco Window Blinds and Shutters in Wadsley bridge! We bring a captivating collection, curated to complement any Wadsley bridge abode, from grand Victorian townhouses to charming riverside flats. Whether you envision the subtle sophistication of wood venetians, the sleekness of contemporary rollers, or the privacy of vertical blinds in Wadsley bridge, our dedicated team at Advenco Window Blinds and Shutter in Wadsley bridge guides you towards the ideal fit. Expert measuring and installation guarantee a flawless finish, and our unparalleled service ensures a stress-free journey. At Advenco Window Blinds and Shutters in Wadsley bridge, we pride ourselves on using premium materials, meticulous craftsmanship, and personalized service to transform your windows into stunning focal points. Step into a world of light and shade, meticulously tailored to your unique Wadsley bridge vision.",
+  "slug": "advenco-window-blinds-and-shutters-wadsley-bridge",
+  "town": "Wadsley bridge",
+  "sourceUrl": "https://advencoblindsandshutters.co.uk/areas/advenco-window-blinds-and-shutters-wadsley-bridge/",
+  "metaTitle": "Blinds and Shutters in Wadsley bridge | Advenco",
+  "metaDescription": "Explore blinds and shutters for your home in Wadsley bridge. Contact Advenco for advice, a quote and measuring and fitting availability.",
+  "badgeLabel": "Areas we cover",
+  "heroHeading": "Blinds and Shutters",
+  "heroSubheading": "in Wadsley bridge",
+  "heroBody": "Looking for blinds or shutters in Wadsley bridge? Tell us about your windows and the rooms you are updating. We can help you compare styles and check measuring and fitting availability for your postcode.",
+  "heroImage": "/images/products/perfectfitshutter3.webp",
+  "heroImageAlt": "White framed shutters at a kitchen window and glazed doors",
+  "introHeading": "Choosing window coverings in Wadsley bridge",
+  "introParagraphs": [
+    "Start with the room: how much daylight you want, when you need privacy and how you use the windows. Then compare the fabrics, finishes and fitting systems that suit those needs."
   ],
-
-  sections: [
+  "sections": [
     {
-      heading: "Bespoke Elegance: Blinds Crafted for Wadsley Bridge's Character",
-      body: "Wadsley bridge's windows deserve bespoke adornments. Advenco Window Blinds and Shutter's made-to-measure service caters to the architectural diversity and functional needs of each Wadsley bridge home. We collaborate with you to design and craft blinds that flawlessly complement your space, be it a majestic bay window overlooking the Castle Esplanade, a skylight illuminating your attic studio, or a charming arched window in a quaint Old Town flat. Let our expertise bring your vision to life with blinds as unique as the city itself.",
-      image: "/images/2024/10/High-Quality-Materials-with-Price-Match-Guarantee-768x512.webp",
-      imageAlt: "Wooden Venetian blinds in a Wadsley Bridge kitchen",
-      imageLeft: true,
+      "heading": "Compare the styles",
+      "body": "Roller blinds offer a simple fabric finish, Roman blinds fold into soft pleats, and Venetian or vertical blinds let you adjust the angle of light. Plantation shutters are another option for adjustable light and privacy."
     },
     {
-      heading: "Elevate Your Wadsley Bridge Business with Efficient Blind Solutions",
-      body: "Foster a productive and professional atmosphere in your Wadsley bridge office with Advenco Window Blinds and Shutter's practical window blind solutions. Our durable blinds at Advenco Window Blinds and Shutters in Wadsley bridge offer exceptional glare control, heat regulation, and privacy, ideal for meeting rooms, co-working spaces, and bustling open-plan offices. Choose from a variety of materials and styles to complement your brand identity and enhance employee comfort.",
-      image: "/images/2024/10/Perfect-Fit-Kitchen-Window-Blinds-in-the-UK-for-All-Window-Types-and-Sizes-768x513.webp",
-      imageAlt: "Perfect Fit kitchen window blinds in a Wadsley Bridge home",
-      imageLeft: false,
+      "heading": "Check your windows",
+      "body": "Bay windows, glazed doors and roof windows need different fitting arrangements. Perfect Fit systems are suitable only for compatible frames. Share photographs and any window model details with your enquiry."
     },
     {
-      heading: "Blinds Tailored to Your Design Palette",
-      body: "At Advenco Window Blinds in Wadsley bridge, we believe your windows deserve a touch of your unique style. Our bespoke service of blinds and shutters in Wadsley bridge lets you tailor every detail – from fabric and color to functionality and operation – to seamlessly blend with your unique interior design. Step into a world of design possibilities and let your windows tell your story.",
-    },
-    {
-      heading: "Ultimate Privacy and Light Control",
-      body: "Vertical blinds by Advenco Window Blinds in Wadsley bridge are a perfect choice for patio doors and large windows. They offer exceptional privacy control and can be easily adjusted to manage the amount of light entering your space. With a variety of colors, textures, and materials to choose from, you can find vertical blinds that perfectly complement your style.",
-    },
-    {
-      heading: "Timeless Warmth and Beauty",
-      body: "Wood venetian blinds by Advenco Window Blinds in Wadsley bridge add a touch of timeless elegance and warmth to any room. They are available in a range of stains and finishes, so you can find the perfect match for your decor. Wood venetian blinds are also durable and easy to care for, making them a great investment for your home.",
-    },
-    {
-      heading: "Effortless Light Filtering and Modern Style",
-      body: "Roller blinds by Advenco Window Blinds in Wadsley bridge are a popular choice for bedrooms and living rooms. They offer a sleek and modern look and are available in a variety of fabrics and colors. Roller blinds by Advenco Window Blinds in Wadsley bridge are also very easy to operate, making them a great choice for busy households.",
-    },
-    {
-      heading: "Sophisticated Ambiance and Luxury",
-      body: "Roman blinds Advenco Window Blinds in Wadsley bridge add a touch of luxury and sophistication to any space. They are made from luxurious fabrics and feature elegant folds. Roman blinds by Advenco Window Blinds in Wadsley bridge are perfect for dressing up your windows and creating a dramatic statement.",
-    },
-    {
-      heading: "Expert Design Advice at Your Doorstep: Free On-Site Window Blind Consultations in Wadsley Bridge",
-      body: "Discover the perfect blinds for your Wadsley bridge home with free on-site consultations from our expert team at Advenco Window Blinds and Shutters in Wadsley bridge. We'll assess your space, discuss your preferences, and showcase our diverse blind collection. Whether it's light control, privacy, or style, our consultants provide personalized advice, bringing a world of window blind possibilities to your doorstep in Wadsley bridge.",
-    },
-    {
-      heading: "Free Measuring & Expert Fitting for Perfect-Fit Blinds in Wadsley Bridge",
-      body: "Advenco Window Blinds and Shutters in Wadsley bridge offers a hassle-free experience with free measuring and fitting services. Our expert team ensures precise measurements for a flawless fit, providing professional installation at no extra cost. This customer-centric approach allows you to enjoy beautiful window treatments with complete confidence and peace of mind.",
-    },
+      "heading": "Measuring, quotes and fitting",
+      "body": "Contact our team with your Wadsley bridge postcode, the number of windows and your preferred style. We will explain the available appointments, the price and the fitting arrangements before you order."
+    }
   ],
-
-  closingBody:
-    "Your Window Blind Wish List Starts Here: Call Advenco Window Blinds and Shutters in Wadsley Bridge for Expert Guidance & Satisfaction Guaranteed. Tired of searching for window blinds that tick all your boxes? Let Advenco Window Blinds and Shutters in Wadsley bridge be your one-stop shop in Wadsley bridge! Our experienced team will guide you through our extensive collection, helping you find blinds in Wadsley bridge that perfectly match your style, needs, and elegance. We'll answer all your questions, recommend the best options for your home, and ensure you make an informed decision. And the best part? Your satisfaction is guaranteed! If you're not completely happy, we'll work tirelessly to make it right. Contact us today and let's turn your window blind wish list into a beautiful reality in Wadsley bridge!",
+  "closingBody": "Use the form below to request advice or a quote. You can also call 0800 054 1880 or email info@advencoblindsandshutters.co.uk."
 };
 
 export default content;

@@ -1,181 +1,146 @@
-/**
- * Blog Listing Page — Content
- *
- * Data for the "/blog/" page. Post titles, excerpts, categories, and
- * featured images are copied verbatim from the WordPress site's blog
- * listing (advencoblindsandshutters.co.uk/blog/) — real images hosted on
- * the source site, not stock substitutes.
- */
-
-
-export interface BlogPost {
-  title: string;
-  /** URL slug — matches the real WordPress post slug, used for "/blog/<slug>/" detail pages. */
-  slug: string;
-  excerpt: string;
-  category?: string;
-  image: string;
-  imageAlt: string;
-}
+export interface BlogPost { title: string; slug: string; excerpt: string; category?: string; image: string; imageAlt: string; }
 
 export const blogHero = {
-  badgeLabel: "Advenco Blog",
-  heading: "The Advenco",
-  subheading: "Journal",
-  body: "Ideas, guides, and inspiration for dressing your windows — from choosing the right blinds and shutters to seasonal care and the latest trends across the UK.",
-  image: "/images/stock/photo-1735822083502-0c5fab870457.jpg",
-  imageAlt: "Cozy living room with white plantation shutters open to a snowy garden",
+  "badgeLabel": "Advenco Blog",
+  "heading": "The Advenco",
+  "subheading": "Journal",
+  "body": "Practical guides to choosing, fitting and caring for blinds and shutters.",
+  "image": "/images/products/dayandnight3.webp",
+  "imageAlt": "Day and night blind with alternating fabric bands at a dining-room window"
 };
 
 export const blogPosts: BlogPost[] = [
   {
-    title: "Elegant Bay Window Shutters to Brighten Your Home",
-    slug: "elegant-bay-window-shutters-to-brighten-your-home",
-    excerpt:
-      "There's something about bay windows that instantly adds charm to a home. They invite more natural light, create extra space, and give a room that timeless, elegant look. But here's...",
-    category: "Blinds",
-    image: "/images/stock/photo-1603673319826-2f109cbf42aa.jpg",
-    imageAlt: "Elegant bay window fitted with shutters",
+    "title": "Choosing Shutters for Bay Windows",
+    "slug": "elegant-bay-window-shutters-to-brighten-your-home",
+    "excerpt": "Bay windows need a shutter layout that follows the individual panes and leaves room for handles and opening panels.",
+    "category": "Blinds",
+    "image": "/images/products/perfectfitshutter3.webp",
+    "imageAlt": "White framed shutters at a kitchen window and glazed doors"
   },
   {
-    title: "Window Shutters for All Seasons: Summer & Winter Benefits",
-    slug: "window-shutters-for-all-seasons-summer-winter-benefits",
-    excerpt:
-      "If there's one home feature that truly works year-round, it's window shutters. In the UK, we're no strangers to unpredictable weather. Some days the sun is blazing, other days it...",
-    category: "Shutters",
-    image: "/images/stock/photo-1735822083502-0c5fab870457.jpg",
-    imageAlt: "Living room with plantation shutters open to a snowy garden",
+    "title": "Using Window Shutters Through the Seasons",
+    "slug": "window-shutters-for-all-seasons-summer-winter-benefits",
+    "excerpt": "The way you use shutters can change with the weather and the direction of daylight. Start with practical light control rather than promises about energy savings.",
+    "category": "Shutters",
+    "image": "/images/products/perfectfitshutter3.webp",
+    "imageAlt": "White framed shutters at a kitchen window and glazed doors"
   },
   {
-    title: "Add Blind Screens to Your Bay Windows for Extra Privacy",
-    slug: "add-blind-screens-to-your-bay-windows-for-extra-privacy",
-    excerpt:
-      "Bay windows are a beautiful feature in any UK home. They let in more natural light, open up your space, and create a cosy nook perfect for reading, relaxing, or...",
-    image: "/images/stock/photo-1696123460860-db4ba71573b8.jpg",
-    imageAlt: "Bay window fitted with a blind screen",
+    "title": "Screen Blinds for Bay Windows: Light and Privacy",
+    "slug": "add-blind-screens-to-your-bay-windows-for-extra-privacy",
+    "excerpt": "Screen fabrics can soften daylight at a bay window, but their privacy depends on the weave and the lighting on each side.",
+    "image": "/images/2024/11/steptodown.com270369-768x576.webp",
+    "imageAlt": "Screen roller fabric filtering sunlight through a window"
   },
   {
-    title: "The Little Upgrade That Transforms Your Living Room",
-    slug: "the-little-upgrade-that-transforms-your-living-room",
-    excerpt:
-      "When it comes to styling your living room, sometimes it's not about big, expensive makeovers. It's often the little upgrades that make the biggest difference. One of those surprisingly powerful...",
-    category: "Blinds & Shutters",
-    image: "/images/stock/photo-1735822083502-0c5fab870457.jpg",
-    imageAlt: "Living room styled with new window blinds",
+    "title": "Choosing New Blinds for Your Living Room",
+    "slug": "the-little-upgrade-that-transforms-your-living-room",
+    "excerpt": "New window coverings can change how a living room feels and how easily you manage daylight. Choose around everyday use as well as appearance.",
+    "category": "Blinds & Shutters",
+    "image": "/images/products/woodvenetianblinds4.webp",
+    "imageAlt": "White Venetian blinds with dark decorative tapes at a kitchen window"
   },
   {
-    title: "Top Living Room Blind Styles for UK Homes",
-    slug: "top-living-room-blind-styles-for-uk-homes",
-    excerpt:
-      "Hey interior-lovers! If you're on a mission to bring stylish comfort into your living room, you've landed in the right place. We're Advenco Blinds & Shutters, proudly UK-based, specialising in...",
-    category: "Blinds",
-    image: "/images/stock/photo-1748939832727-a2f0abdff540.jpg",
-    imageAlt: "Living room window fitted with a sheer Roman blind",
+    "title": "Living Room Blind Styles to Consider",
+    "slug": "top-living-room-blind-styles-for-uk-homes",
+    "excerpt": "Different blind styles suit different ways of using a living room. Compare how they control light, how they stack and how they look from inside and outside.",
+    "category": "Blinds",
+    "image": "/images/products/dayandnight3.webp",
+    "imageAlt": "Day and night blind with alternating fabric bands at a dining-room window"
   },
   {
-    title: "Best Bedroom Window Blinds for a Cozy and Stylish Look",
-    slug: "best-bedroom-window-blinds-for-a-cozy-and-stylish-look",
-    excerpt:
-      "Hey there, interior enthusiasts! If you've been hunting for the perfect bedroom window blinds, welcome home. Whether you're chasing that snug, stylish vibe or simply trying to block out the...",
-    image: "/images/stock/photo-1748939832727-a2f0abdff540.jpg",
-    imageAlt: "Bedroom window fitted with cosy blinds",
+    "title": "Bedroom Blinds for a Cosy, Practical Room",
+    "slug": "best-bedroom-window-blinds-for-a-cozy-and-stylish-look",
+    "excerpt": "A bedroom blind needs to work for sleeping, dressing and daylight during the day. The best choice depends on how dark and private you need the room to be.",
+    "image": "/images/stock/photo-1705304367364-05fa6db71329.jpg",
+    "imageAlt": "Roman blind with fabric folds above a bed"
   },
   {
-    title: "Top 5 Benefits of Installing Perfect Fit Blinds in Your Home",
-    slug: "top-5-benefits-of-installing-perfect-fit-blinds-in-your-home",
-    excerpt:
-      "When it comes to updating your windows, it's easy to get lost in a sea of choices but if you're looking for a sleek, smart, and hassle-free solution, perfect fit...",
-    category: "Blinds & Shutters",
-    image: "/images/stock/photo-1696123460860-db4ba71573b8.jpg",
-    imageAlt: "Perfect Fit blinds installed in a modern home",
+    "title": "Five Things to Know About Perfect Fit Blinds",
+    "slug": "top-5-benefits-of-installing-perfect-fit-blinds-in-your-home",
+    "excerpt": "Perfect Fit systems hold a blind within a frame close to the glass. Their suitability depends on the window and the particular blind style.",
+    "category": "Blinds & Shutters",
+    "image": "/images/products/perfectfitblinds1.webp",
+    "imageAlt": "Individual framed Venetian blinds fitted within three window panes"
   },
   {
-    title: "The Ultimate Guide to Buying Window Shutters in the UK",
-    slug: "the-ultimate-guide-to-buying-window-shutters-in-the-uk",
-    excerpt:
-      "Thinking of upgrading your home with window shutters but not sure where to begin? You're in the right place. Whether you're leaning towards a classic wood window shutter, considering modern...",
-    category: "Blinds & Shutters",
-    image: "/images/stock/photo-1728532966669-cde5cd5886a6.jpg",
-    imageAlt: "Classic wood window shutters in a bright room",
+    "title": "A Practical Guide to Choosing Window Shutters",
+    "slug": "the-ultimate-guide-to-buying-window-shutters-in-the-uk",
+    "excerpt": "Choose shutters by considering the window, panel layout, material and the way you want to control light.",
+    "category": "Blinds & Shutters",
+    "image": "/images/products/perfectfitshutter1.webp",
+    "imageAlt": "White framed shutters fitted to glazed doors"
   },
   {
-    title: "Perfect Fit Roller Blinds for Every Space",
-    slug: "perfect-fit-roller-blinds-for-every-space",
-    excerpt:
-      "Looking for roller blinds that slide in like they were born for your window? Say hello to perfect fit blinds. These sleek, frame-mounted roller blinds snap into place inside your...",
-    image: "/images/stock/photo-1757452608866-0b9c2f3e2d6b.jpg",
-    imageAlt: "Perfect Fit roller blinds installed in a window frame",
+    "title": "Perfect Fit Roller Blinds: Check the Window First",
+    "slug": "perfect-fit-roller-blinds-for-every-space",
+    "excerpt": "A Perfect Fit roller system combines roller fabric with a compatible window-frame fitting. It is an option to assess window by window.",
+    "image": "/images/products/perfectfitblinds1.webp",
+    "imageAlt": "Individual framed Venetian blinds fitted within three window panes"
   },
   {
-    title: "Top 5 Window Blinds Trends in the UK for 2025: A Look Ahead with Advenco Blinds",
-    slug: "top-5-window-blinds-trends-in-the-uk-for-2025-a-look-ahead-with-advenco-blinds",
-    excerpt:
-      "Although window blinds are sometimes overlooked in terms of home décor, they can drastically change the atmosphere of a room. For window blinds trends, 2025 looks to be an interesting...",
-    category: "Blinds",
-    image: "/images/stock/photo-1758448756207-54505680d130.jpg",
-    imageAlt: "Stylish window blinds representing 2025 trends",
+    "title": "Five Blind Styles to Explore for Your Home",
+    "slug": "top-5-window-blinds-trends-in-the-uk-for-2025-a-look-ahead-with-advenco-blinds",
+    "excerpt": "Styles change, but practical light control and a finish you enjoy are useful starting points. These five styles offer different ways to dress a window.",
+    "category": "Blinds",
+    "image": "/images/products/dayandnight3.webp",
+    "imageAlt": "Day and night blind with alternating fabric bands at a dining-room window"
   },
   {
-    title: "Blinds vs Shutters: Which is Best for Your Windows?",
-    slug: "blinds-vs-shutters-which-is-best-for-your-windows",
-    excerpt:
-      "When it comes to choosing the perfect window covering for your home, two of the most popular options are blinds and shutters. Both have their own unique features, and making...",
-    category: "Blinds & Shutters",
-    image: "/images/stock/photo-1757359056339-22968344cce6.jpg",
-    imageAlt: "Side-by-side comparison of blinds and shutters",
+    "title": "Blinds or Shutters: Comparing the Options",
+    "slug": "blinds-vs-shutters-which-is-best-for-your-windows",
+    "excerpt": "Blinds and shutters offer different looks, operating methods and fitting requirements. The right choice depends on your room and windows.",
+    "category": "Blinds & Shutters",
+    "image": "/images/products/perfectfitshutter3.webp",
+    "imageAlt": "White framed shutters at a kitchen window and glazed doors"
   },
   {
-    title: "The Benefits of Installing Shutters in Your UK Home",
-    slug: "the-benefits-of-installing-shutters-in-your-uk-home",
-    excerpt:
-      "When it comes to enhancing your home's style, comfort, and functionality, few things achieve this better than shutters. Whether you're considering plantation shutters to modernize your living room or classic...",
-    category: "Shutters",
-    image: "/images/stock/photo-1757452608866-0b9c2f3e2d6b.jpg",
-    imageAlt: "Plantation shutters installed in a modern living room",
+    "title": "What Plantation Shutters Can Offer Your Home",
+    "slug": "the-benefits-of-installing-shutters-in-your-uk-home",
+    "excerpt": "Plantation shutters combine framed panels with adjustable louvres. Their practical value depends on the layout and how you use the room.",
+    "category": "Shutters",
+    "image": "/images/products/perfectfitshutter5.webp",
+    "imageAlt": "White framed shutter slats beside an open glazed door"
   },
   {
-    title: "Best Blinds for Privacy Without Blocking Natural Light",
-    slug: "best-blinds-for-privacy-without-blocking-natural-light",
-    excerpt:
-      "One of the toughest problems in interior design is striking the ideal mix between natural light and privacy. Although heavy drapes or blackout blinds guarantee privacy, they often leave rooms...",
-    category: "Blinds",
-    image: "/images/stock/photo-1758448756207-54505680d130.jpg",
-    imageAlt: "Sheer blinds providing privacy without blocking light",
+    "title": "Balancing Privacy and Natural Light with Blinds",
+    "slug": "best-blinds-for-privacy-without-blocking-natural-light",
+    "excerpt": "Light and privacy often need adjusting throughout the day. Fabric transparency, slat angle and the lighting outside all affect the result.",
+    "category": "Blinds",
+    "image": "/images/products/dayandnight1.webp",
+    "imageAlt": "Day and night blinds with alternating sheer and opaque bands in a dining area"
   },
   {
-    title: "Choosing the Right Window Shutters for Every Room in Your House",
-    slug: "choosing-the-right-window-shutters-for-every-room-in-your-house",
-    excerpt:
-      "Few things can compare to the impact of window shutters when it comes to giving your interiors a dash of classic elegance and functionality. They...",
-    category: "Shutters",
-    image: "/images/stock/photo-1748939832727-a2f0abdff540.jpg",
-    imageAlt: "Window shutters fitted across different rooms of a house",
+    "title": "Choosing Shutters for Different Rooms",
+    "slug": "choosing-the-right-window-shutters-for-every-room-in-your-house",
+    "excerpt": "The same shutter specification will not suit every room. Consider moisture, privacy, furniture and the space available for opening panels.",
+    "category": "Shutters",
+    "image": "/images/products/perfectfitshutter3.webp",
+    "imageAlt": "White framed shutters at a kitchen window and glazed doors"
   },
   {
-    title: "A Complete Guide to Shutters: Styles, Materials, and Benefits",
-    slug: "a-complete-guide-to-shutters-styles-materials-and-benefits",
-    excerpt:
-      "Few solutions are as classic and practical as window shutters when it comes to improving the appearance, seclusion, and energy efficiency of your house. These...",
-    category: "Shutters",
-    image: "/images/stock/photo-1758448756207-54505680d130.jpg",
-    imageAlt: "Guide illustration of shutter styles and materials",
+    "title": "Shutter Styles, Materials and Fitting Explained",
+    "slug": "a-complete-guide-to-shutters-styles-materials-and-benefits",
+    "excerpt": "A shutter has several parts to choose: the panel layout, louvres, frame, finish and operating arrangement.",
+    "category": "Shutters",
+    "image": "/images/products/perfectfitshutter1.webp",
+    "imageAlt": "White framed shutters fitted to glazed doors"
   },
   {
-    title: "How to Choose the Right Blinds & Shutters – A Complete Guide by Advenco Blinds",
-    slug: "how-to-choose-the-right-blinds-shutters-a-complete-guide-by-advenco-blinds",
-    excerpt:
-      "Selecting the correct blinds and shutters is rather important when trying to improve the appearance and utility of your house. They not only bring privacy and style but also management...",
-    category: "Blinds & Shutters",
-    image: "/images/stock/photo-1757359056339-22968344cce6.jpg",
-    imageAlt: "Guide to choosing the right blinds and shutters",
+    "title": "How to Choose Blinds and Shutters",
+    "slug": "how-to-choose-the-right-blinds-shutters-a-complete-guide-by-advenco-blinds",
+    "excerpt": "Start with what your room needs, then compare the products that can meet those needs within your budget.",
+    "category": "Blinds & Shutters",
+    "image": "/images/products/woodvenetianblinds4.webp",
+    "imageAlt": "White Venetian blinds with dark decorative tapes at a kitchen window"
   },
   {
-    title: "Best Shutters for Windows in the UK – Top Picks by Advenco Blinds",
-    slug: "best-shutters-for-windows-in-the-uk-top-picks-by-advenco-blinds",
-    excerpt:
-      "Regarding improving the insulation, security, and appearance of your house, shutters for windows UK are a great option. There are lots of choices to fit every requirement and budget whether...",
-    category: "Shutters",
-    image: "/images/stock/photo-1758448756207-54505680d130.jpg",
-    imageAlt: "Top shutter picks for UK windows",
-  },
+    "title": "Finding Shutters That Suit Your Windows",
+    "slug": "best-shutters-for-windows-in-the-uk-top-picks-by-advenco-blinds",
+    "excerpt": "There is no single shutter style that suits every window. Window shape, material and panel movement all affect the choice.",
+    "category": "Shutters",
+    "image": "/images/products/perfectfitshutter3.webp",
+    "imageAlt": "White framed shutters at a kitchen window and glazed doors"
+  }
 ];

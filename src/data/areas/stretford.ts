@@ -1,67 +1,36 @@
 import type { TownPageContent } from "./types";
 
-
 const content: TownPageContent = {
-  slug: "advenco-window-blinds-and-shutters-stretford",
-  town: "Stretford",
-  sourceUrl: "https://advencoblindsandshutters.co.uk/areas/advenco-window-blinds-and-shutters-stretford/",
-  metaTitle: "Advenco Window Blinds and Shutters – Stretford",
-  metaDescription:
-    "Custom vertical, roller, Venetian, and Perfect Fit blinds for Stretford homes and offices, with free consultation and professional installation.",
-
-  badgeLabel: "Stretford",
-  heroHeading: "Advenco Blinds",
-  heroSubheading: "in Stretford",
-  heroBody:
-    "Are you looking to transform your windows in Stretford? Advenco Window Blinds and Shutters in Stretford offers a dazzling array of featured products and custom-made blinds tailored to your unique needs.",
-  heroImage: "/images/stock/photo-1745761264415-6acbdb47a0c7.jpg",
-  heroImageAlt: "Close-up of wooden Venetian shutter slats on a balcony window",
-
-  introHeading: "Elevate Your Windows with Style and Precision: Unveiling Advenco Window Blinds and Shutters in Stretford",
-  introParagraphs: [
-    "Are you looking to transform your windows in Stretford? Look no further than Advenco Window Blinds and Shutters in Stretford! We offer a dazzling array of featured products, exceptional additional services, and custom-made blinds in Stretford for homes and commercial buildings, all tailored to your unique needs and style. Whether you crave the clean lines of contemporary roller blinds, the timeless elegance of Venetian slats, or the luxurious folds of Roman shades, diverse collection by Advenco Window Blinds and Shutters in Stretford has the perfect solution to transform your space. Picture sun-drenched mornings greeted by vibrant vertical blinds by Advenco Window Blinds in Stretford, cozy evenings bathed in the warm glow of blackout rollers, or sleek office spaces empowered by adjustable Venetian blinds by Advenco Window Blinds in Stretford. We cater to every taste and need, from child-safe Perfect Fit systems to motorized marvels that dance to your touch.",
+  "slug": "advenco-window-blinds-and-shutters-stretford",
+  "town": "Stretford",
+  "sourceUrl": "https://advencoblindsandshutters.co.uk/areas/advenco-window-blinds-and-shutters-stretford/",
+  "metaTitle": "Blinds and Shutters in Stretford | Advenco",
+  "metaDescription": "Explore blinds and shutters for your home in Stretford. Contact Advenco for advice, a quote and measuring and fitting availability.",
+  "badgeLabel": "Areas we cover",
+  "heroHeading": "Blinds and Shutters",
+  "heroSubheading": "in Stretford",
+  "heroBody": "Looking for blinds or shutters in Stretford? Tell us about your windows and the rooms you are updating. We can help you compare styles and check measuring and fitting availability for your postcode.",
+  "heroImage": "/images/products/perfectfitshutter3.webp",
+  "heroImageAlt": "White framed shutters at a kitchen window and glazed doors",
+  "introHeading": "Choosing window coverings in Stretford",
+  "introParagraphs": [
+    "Start with the room: how much daylight you want, when you need privacy and how you use the windows. Then compare the fabrics, finishes and fitting systems that suit those needs."
   ],
-
-  sections: [
+  "sections": [
     {
-      heading: "No Window Left Behind: Custom Blinds to Fit Your Stretford Home's Unique Charm",
-      body: "Step into a world of window possibilities with Advenco Window Blinds and Shutters in Stretford. Ditch the one-size-fits-all approach and embrace blinds by Advenco Window Blinds in Stretford that seamlessly integrate with your home's unique character. Whether you're seeking the timeless elegance of bay window drapes or the contemporary chic of skylight blinds by Advenco Window Blinds in Stretford, our expert design team and skilled craftsmen collaborate with you to bring your vision to life. From oddly shaped corners to soaring expanses of glass, no window is a challenge at Advenco Window Blinds in Stretford. We specialize in crafting blinds that not only enhance your space's aesthetics but also cater to your functional needs. Imagine sun-drenched mornings greeted by perfectly fitted blinds, cozy evenings bathed in the warm glow of custom blackout solutions, or child-safe havens secured within innovative Perfect Fit systems. At Advenco Window Blinds and Shutters in Stretford, your windows are our canvas, and your home's uniqueness is our inspiration.",
-      image: "/images/stock/photo-1748939832727-a2f0abdff540.jpg",
-      imageAlt: "Custom-fitted blinds in a Stretford home",
-      imageLeft: true,
+      "heading": "Compare the styles",
+      "body": "Roller blinds offer a simple fabric finish, Roman blinds fold into soft pleats, and Venetian or vertical blinds let you adjust the angle of light. Plantation shutters are another option for adjustable light and privacy."
     },
     {
-      heading: "From Conference Rooms to Open-Plan: Create the Perfect Work Environment with Advenco Window Blinds and Shutters in Stretford",
-      body: "Transform your business into a haven of productivity and professionalism with intelligent window blind solutions of Advenco Window Blinds and Shutters in Stretford. Elevate your office space with durable blinds by Advenco Window Blinds and Shutters in Stretford that offer exceptional glare control, heat regulation, and privacy, ensuring optimal comfort and focus for your team. Whether you seek sleek blinds in Stretford for minimalist conference rooms or stylish options to complement your brand aesthetic, Balmoral's diverse collection caters to every need. Imagine well-lit meeting rooms bathed in the soft glow of adjustable Venetian blinds by Advenco Window Blinds in Stretford, open-plan offices empowered by motorized marvels that dance to your touch, or confidential conversations shielded by high-quality blackout solutions. At Advenco Window Blinds and Shutters in Stretford, we understand the critical role windows play in a successful business environment. Let us help you create the perfect work atmosphere that inspires, empowers, and reflects your brand identity.",
+      "heading": "Check your windows",
+      "body": "Bay windows, glazed doors and roof windows need different fitting arrangements. Perfect Fit systems are suitable only for compatible frames. Share photographs and any window model details with your enquiry."
     },
     {
-      heading: "Vertical Blinds in Stretford",
-      body: "Ideal for large windows, patio doors, and even awkward spaces, our vertical blinds by Advenco Window Blinds in Stretford offer effortless light control and a touch of elegance. Choose from a variety of materials, textures, and colours to complement your décor.",
-    },
-    {
-      heading: "Roller Blinds in Stretford",
-      body: "Simple yet sophisticated, roller blinds by Advenco Window Blinds in Stretford are a timeless classic. We offer a vast selection of fabrics, including blackout options for ultimate privacy and light control, perfect for bedrooms and home cinemas.",
-    },
-    {
-      heading: "Venetian Blinds in Stretford",
-      body: "Offering unmatched versatility and adjustable light control, Venetian blinds by Advenco Window Blinds in Stretford are a popular choice for offices, living rooms, and kitchens. Choose from aluminum, wood, or faux wood for a touch of classic charm or modern chic.",
-    },
-    {
-      heading: "Perfect Fit Blinds in Stretford",
-      body: "Goodbye to drilling with our innovative Perfect Fit blinds by Advenco Window Blinds in Stretford! These clever systems clip directly onto your window frame, eliminating the need for brackets or screws, making them ideal for rented properties or period homes.",
-    },
-    {
-      heading: "Free Measuring and Consultation",
-      body: "Our experienced team at Advenco Window Blinds and Shutters in Stretford will visit your home or business to measure your windows and discuss your needs, offering expert advice and recommendations to find the perfect blind solution for your space.",
-    },
-    {
-      heading: "Professional Installation: Motorisation and Automation",
-      body: "We take care of everything! Our skilled installers at Advenco Window Blinds and Shutters in Stretford will ensure your blinds in Stretford are fitted flawlessly and functioning perfectly, leaving you with stunning windows and peace of mind. Upgrade your blinds to the next level with convenient motorisation and automation options. Control your blinds in Stretford home and offices with the touch of a button or even integrate them into your smart home system for effortless convenience.",
-    },
+      "heading": "Measuring, quotes and fitting",
+      "body": "Contact our team with your Stretford postcode, the number of windows and your preferred style. We will explain the available appointments, the price and the fitting arrangements before you order."
+    }
   ],
-
-  closingBody:
-    "Invest in Window Dressings that Make a Statement: When you choose Advenco Window Blinds and Shutters in Stretford, you're not just covering your windows; you're investing in the success of your business. Our blinds are more than just functional – they're an extension of your brand, silently communicating professionalism, innovation, and a commitment to excellence. Advenco Window Blinds and Shutters in Stretford offers a wide variety of blind styles and materials to choose from, so you can find the perfect blinds to fit your needs and budget. We also offer free consultations and professional installation, so you can be sure that your blinds will be installed correctly and look great. Contact us today to schedule a free consultation and let's discuss how Advenco Window Blinds and Shutters in Stretford can help your windows make a lasting impression.",
+  "closingBody": "Use the form below to request advice or a quote. You can also call 0800 054 1880 or email info@advencoblindsandshutters.co.uk."
 };
 
 export default content;
