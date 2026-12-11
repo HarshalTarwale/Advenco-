@@ -27,6 +27,23 @@
   --color-advenco-border:      #e2e8f0;
 }
 
+/* ---------- Christmas snowfall (hero) — toggle in src/data/seasonalTheme.ts ---------- */
+.snowflake {
+  position: absolute;
+  top: -10px;
+  border-radius: 9999px;
+  background: #ffffff;
+  animation: snowfall linear infinite;
+}
+
+@keyframes snowfall {
+  to { transform: translate3d(30px, 940px, 0); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .snowflake { display: none; }
+}
+
 /* ---------- Base Resets ---------- */
 *,
 *::before,

@@ -19,6 +19,7 @@
 import { useState, useEffect, useRef } from "react";
 import Link from "next/link";
 import Image from "next/image";
+import { seasonalTheme } from "@/data/seasonalTheme";
 
 /* ---------- Type Definitions ---------- */
 
@@ -644,6 +645,11 @@ function SubProductIcon({ label }: { label: string }) {
   return buildingIconProducts.has(label) ? <BuildingBlindIcon /> : <BlindIcon />;
 }
 
+/* Quote buttons turn festive red during the Christmas theme */
+const quoteColors = seasonalTheme.enabled
+  ? "bg-[#b3182b] hover:bg-[#8f1222]"
+  : "bg-advenco-teal hover:bg-advenco-teal-dark";
+
 /* ---------- Component ---------- */
 
 export default function Navbar() {
@@ -921,7 +927,7 @@ export default function Navbar() {
               <Link
                 id="get-a-quote-nav"
                 href="#contact"
-                className="hidden lg:inline-flex items-center px-5 py-2.5 bg-advenco-teal hover:bg-advenco-teal-dark text-white text-xs font-bold tracking-widest uppercase transition-colors rounded-sm"
+                className={`hidden lg:inline-flex items-center px-5 py-2.5 ${quoteColors} text-white text-xs font-bold tracking-widest uppercase transition-colors rounded-sm`}
               >
                 Get A Quote
               </Link>
@@ -1097,7 +1103,7 @@ export default function Navbar() {
               <Link
                 href="#contact"
                 onClick={() => setMobileOpen(false)}
-                className="flex items-center justify-center w-full py-3 bg-advenco-teal hover:bg-advenco-teal-dark text-white text-sm font-bold tracking-widest uppercase rounded-sm transition-colors"
+                className={`flex items-center justify-center w-full py-3 ${quoteColors} text-white text-sm font-bold tracking-widest uppercase rounded-sm transition-colors`}
               >
                 Get A Quote
               </Link>
