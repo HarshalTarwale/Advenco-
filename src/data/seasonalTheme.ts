@@ -7,6 +7,6 @@ export const seasonalTheme = {
   enabled: true,
   /** Short line above the hero heading */
   saleText: "Our Christmas Sale is now on",
-  heroImage: "/images/christmas/living.webp",
+  heroImage: "/images/christmas/advenco-christmas-hero-v2.webp",
   heroAlt: "Living room with Roman blinds in a bay window, beside a decorated Christmas tree and wreath",
 };
